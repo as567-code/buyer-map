@@ -13,6 +13,13 @@ test('score is repeat rate x field x size x distance', () => {
   assert.ok(Math.abs(near!.score - 100 * 0.8 * 0.7 * 1 * 1) < 1e-9);
 });
 
+test('distance lowers the score itself, not just the note beside it', () => {
+  const [home, away] = [buyer({ cik: 1, state: 'TX' }), buyer({ cik: 2, state: 'NY' })];
+  const list = rankBuyers([away, home], seller, rates, END);
+  assert.deepEqual(list.map((s) => s.company.cik), [1, 2]);
+  assert.ok(Math.abs(list[1]!.score - list[0]!.score * distanceFit('TX', 'NY').factor) < 1e-9);
+});
+
 test('a steady buyer outranks a bigger one-off', () => {
   const steady = buyer({ cik: 1 });
   const oneOff = buyer({ cik: 2, spend: [0, 0, 0, 0, 0, 0, 0, 0, 0, 9000 * M] });
