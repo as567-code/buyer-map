@@ -2,6 +2,8 @@
 
 Describe a business (industry, state, yearly sales) and get a ranked list of public companies that have actually spent cash buying others in that field, year by year, with a link to the SEC filing behind every figure.
 
+**[Open the site](https://as567-code.github.io/buyer-map/)**
+
 Independent project, not affiliated with OffDeal. Built with Claude Code.
 
 <!-- results:start -->

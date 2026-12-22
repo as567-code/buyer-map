@@ -150,7 +150,7 @@ export function App() {
       <footer>
         <p>
           Independent project by Aditya Swaroop, not affiliated with OffDeal or any company listed here. Built with Claude Code.{' '}
-          <a href="https://github.com/as567-code">github.com/as567-code</a>
+          <a href="https://github.com/as567-code/buyer-map">Code, tests and data</a>
         </p>
         <p>
           Figures come from company filings through the SEC’s public data service, downloaded {longDate(data.pulled)}. This describes past spending. It
