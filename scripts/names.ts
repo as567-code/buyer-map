@@ -7,10 +7,14 @@ const BRANDS: Record<string, string> = Object.fromEntries(
     .split(/\s+/).map((b) => [b.toUpperCase(), b]),
 );
 
+/** True when a name has real capitalization, not just a lower-case legal suffix as in "CAMPBELL'S Co". */
+const hasOwnCase = (s: string): boolean => /[a-z]/.test(s.replace(/\b(Inc|Corp|Co|Ltd)\b/g, ''));
+
 /** Drops EDGAR's state suffixes ("/DE/") and calms names filed in capitals. Mixed-case names are left alone. */
 export function cleanName(raw: string): string {
-  const name = raw.replace(/\s*[/\\]\s*[A-Za-z]{2,12}\s*[/\\]?\s*$/, '').replace(/\s+/g, ' ').trim();
-  if (/[a-z]/.test(name)) return name;
+  let name = raw.replace(/\s*[/\\]\s*[A-Za-z]{2,12}\s*[/\\]?\s*$/, '').replace(/\s+/g, ' ').trim();
+  if (hasOwnCase(name)) return name;
+  name = name.toUpperCase();
   return name
     .split(' ')
     .map((word, i) => {
@@ -29,8 +33,12 @@ const key = (s: string): string => s.toUpperCase().replace(/&/g, ' AND ').replac
 /** True when two names differ only by punctuation or a legal suffix. */
 export const sameName = (a: string, b: string): boolean => key(cleanName(a)) === key(cleanName(b));
 
-/** The name on the latest filing, borrowing the company's own capitalization when only the other source has it. */
+/**
+ * The company's current name. The yearly files can still carry a name from before a change, so the company
+ * header wins when the two differ. When they are the same name, keeps whichever has proper capitalization.
+ */
 export function bestName(filed: string, header = ''): string {
-  const name = filed || header;
-  return header && !/[a-z]/.test(name) && /[a-z]/.test(cleanName(header).replace(/\b(Inc|Corp|Co|Ltd)\b/g, '')) && sameName(name, header) ? cleanName(header) : cleanName(name);
+  if (!filed || !header) return cleanName(filed || header);
+  if (!sameName(filed, header)) return cleanName(header);
+  return cleanName(!hasOwnCase(filed) && hasOwnCase(header) ? header : filed);
 }

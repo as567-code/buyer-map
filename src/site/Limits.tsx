@@ -20,7 +20,9 @@ export function Limits() {
       <h3>How the figures were cleaned</h3>
       <p>
         Out of {n(c.companyYearsWithAFigure)} yearly figures, {n(c.negative)} were negative and aren’t counted as buying, because a minus sign can mean either a filing slip or a target that came with more cash than it cost.
-        Another {n(c.under1M)} were under $1M. {n(c.moreThanTwiceTotalAssets)} were more than twice the company’s total assets and were dropped as likely unit errors.
+        Another {n(c.under1M)} were under $1M. {n(c.moreThanTwiceTotalAssets)} were more than twice the company’s total assets and were dropped as likely unit errors.{' '}
+        {n(c.yearlySpendingFromQuarterlyReport)} spending figures and {n(c.yearlyRevenueFromQuarterlyReport)} sales figures came from quarterly reports that gave an amount with full-year dates, which can be a labeling slip.
+        For spending, the annual report’s figure was used wherever there was one. The sales figures weren’t used.
         In {n(c.mainTagZeroButOtherTagPositive)} cases the main line said zero while another tag showed a payment, so the payment was used. {n(c.coFilerDuplicatesRemoved)} subsidiaries that filed the same figures as their parent were removed.
         Fiscal years are matched to the calendar year they mostly cover, and every bar shows its real end date.
       </p>

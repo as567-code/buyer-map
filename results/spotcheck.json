@@ -1,0 +1,488 @@
+{
+ "checkedOn": "2026-12-22",
+ "figures": 39,
+ "matched": 39,
+ "headersChecked": 8,
+ "headersMatched": 8,
+ "results": [
+  {
+   "company": "Quanta Services, Inc.",
+   "cik": 1050915,
+   "year": "2025",
+   "shown": 3052116000,
+   "accn": "0001050915-26-000006",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001050915/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Quanta Services, Inc.",
+   "cik": 1050915,
+   "year": "2026 so far",
+   "shown": 1095815000,
+   "accn": "0001050915-26-000041",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001050915/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "EMCOR Group, Inc.",
+   "cik": 105634,
+   "year": "2025",
+   "shown": 1022105000,
+   "accn": "0000105634-26-000025",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000105634/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "EMCOR Group, Inc.",
+   "cik": 105634,
+   "year": "2026 so far",
+   "shown": 797375000,
+   "accn": "0000105634-26-000130",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000105634/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Comfort Systems USA, Inc.",
+   "cik": 1035983,
+   "year": "2025",
+   "shown": 279610000,
+   "accn": "0001104659-26-017530",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001035983/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Comfort Systems USA, Inc.",
+   "cik": 1035983,
+   "year": "2026 so far",
+   "shown": 262873000,
+   "accn": "0001104659-26-118159",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001035983/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Rollins, Inc.",
+   "cik": 84839,
+   "year": "2025",
+   "shown": 309518000,
+   "accn": "0000084839-26-000008",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000084839/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Rollins, Inc.",
+   "cik": 84839,
+   "year": "2026 so far",
+   "shown": 162646000,
+   "accn": "0000084839-26-000045",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000084839/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Carrier Global Corporation",
+   "cik": 1783180,
+   "year": "2025",
+   "shown": 107000000,
+   "accn": "0001783180-26-000008",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783180/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Carrier Global Corporation",
+   "cik": 1783180,
+   "year": "2026 so far",
+   "shown": 118000000,
+   "accn": "0001783180-26-000037",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783180/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "MasTec, Inc.",
+   "cik": 15615,
+   "year": "2025",
+   "shown": 71044000,
+   "accn": "0000015615-26-000020",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000015615/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "MasTec, Inc.",
+   "cik": 15615,
+   "year": "2026 so far",
+   "shown": 1634219000,
+   "accn": "0000015615-26-000125",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000015615/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "APi Group Corporation",
+   "cik": 1796209,
+   "year": "2025",
+   "shown": 186000000,
+   "accn": "0001628280-26-011620",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001796209/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "APi Group Corporation",
+   "cik": 1796209,
+   "year": "2026 so far",
+   "shown": 1356000000,
+   "accn": "0001628280-26-068186",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001796209/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "IES Holdings, Inc.",
+   "cik": 1048268,
+   "year": "2025",
+   "shown": 52368000,
+   "accn": "0001048268-26-000175",
+   "end": "2025-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001048268/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "IES Holdings, Inc.",
+   "cik": 1048268,
+   "year": "2026 so far",
+   "shown": 143108000,
+   "accn": "0001048268-26-000175",
+   "end": "2026-09-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001048268/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Forward AIR Corporation",
+   "cik": 912728,
+   "year": "2021",
+   "shown": 59866000,
+   "accn": "0001628280-24-011530",
+   "end": "2021-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000912728/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "CSX Corporation",
+   "cik": 277948,
+   "year": "2021",
+   "shown": 541000000,
+   "accn": "0000277948-24-000010",
+   "end": "2021-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000277948/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Scholastic Corporation",
+   "cik": 866729,
+   "year": "2024",
+   "shown": 176200000,
+   "accn": "0000866729-26-000018",
+   "end": "2025-05-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000866729/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "American Public Education, Inc.",
+   "cik": 1201792,
+   "year": "2016",
+   "shown": 46128000,
+   "accn": "0001201792-17-000003",
+   "end": "2016-12-31",
+   "tag": "PaymentsToAcquireBusinessesGross",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001201792/us-gaap/PaymentsToAcquireBusinessesGross.json"
+  },
+  {
+   "company": "ManpowerGroup Inc.",
+   "cik": 871763,
+   "year": "2022",
+   "shown": 16400000,
+   "accn": "0000950170-25-023186",
+   "end": "2022-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000871763/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Genpact LTD",
+   "cik": 1398659,
+   "year": "2017",
+   "shown": 284822000,
+   "accn": "0001564590-20-008158",
+   "end": "2017-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001398659/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Essential Utilities, Inc.",
+   "cik": 78128,
+   "year": "2025",
+   "shown": 71000000,
+   "accn": "0001193125-26-124163",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000078128/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Casella Waste Systems, Inc.",
+   "cik": 911177,
+   "year": "2021",
+   "shown": 170647000,
+   "accn": "0000911177-24-000005",
+   "end": "2021-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000911177/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "VSE Corporation",
+   "cik": 102752,
+   "year": "2023",
+   "shown": 218581000,
+   "accn": "0000102752-26-000015",
+   "end": "2023-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000102752/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Huron Consulting Group Inc.",
+   "cik": 1289848,
+   "year": "2018",
+   "shown": 215000,
+   "accn": "0001289848-21-000009",
+   "end": "2018-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001289848/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Smurfit Westrock plc",
+   "cik": 2005951,
+   "year": "2023",
+   "shown": 29000000,
+   "accn": "0001628280-26-012555",
+   "end": "2023-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002005951/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Stagwell Inc.",
+   "cik": 876883,
+   "year": "2025",
+   "shown": 6179000,
+   "accn": "0000876883-26-000010",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000876883/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Tenet Healthcare Corp",
+   "cik": 70318,
+   "year": "2016",
+   "shown": 117000000,
+   "accn": "0000070318-19-000017",
+   "end": "2016-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000070318/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "AdaptHealth Corp.",
+   "cik": 1725255,
+   "year": "2020",
+   "shown": 769337000,
+   "accn": "0001628280-23-005590",
+   "end": "2020-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001725255/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "LSI Industries Inc",
+   "cik": 763532,
+   "year": "2025",
+   "shown": 24552000,
+   "accn": "0001437749-26-029621",
+   "end": "2025-06-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000763532/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "SunPower Inc.",
+   "cik": 1838987,
+   "year": "2025",
+   "shown": 19339000,
+   "accn": "0001213900-26-081056",
+   "end": "2025-12-28",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001838987/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Ferguson Enterprises Inc.",
+   "cik": 2011641,
+   "year": "2022",
+   "shown": 650000000,
+   "accn": "0002011641-24-000005",
+   "end": "2022-07-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0002011641/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Watts Water Technologies Inc",
+   "cik": 795403,
+   "year": "2018",
+   "shown": 1700000,
+   "accn": "0001558370-21-001199",
+   "end": "2018-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000795403/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "ABM Industries Inc",
+   "cik": 771497,
+   "year": "2016",
+   "shown": 96000000,
+   "accn": "0001628280-18-015372",
+   "end": "2016-10-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000771497/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "The Clorox Company",
+   "cik": 21076,
+   "year": "2016",
+   "shown": 290000000,
+   "accn": "0000021076-18-000011",
+   "end": "2016-06-30",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000021076/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Howmet Aerospace Inc.",
+   "cik": 4281,
+   "year": "2016",
+   "shown": -10000000,
+   "accn": "0000004281-19-000031",
+   "end": "2016-12-31",
+   "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000004281/us-gaap/PaymentsToAcquireBusinessesNetOfCashAcquired.json"
+  },
+  {
+   "company": "Acme United Corp",
+   "cik": 2098,
+   "year": "2025",
+   "shown": 1651749,
+   "accn": "0001193125-26-102079",
+   "end": "2025-12-31",
+   "tag": "PaymentsToAcquireBusinessesGross",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000002098/us-gaap/PaymentsToAcquireBusinessesGross.json"
+  },
+  {
+   "company": "Avery Dennison Corp",
+   "cik": 8818,
+   "year": "2020",
+   "shown": 350400000,
+   "accn": "0000008818-23-000002",
+   "end": "2021-01-02",
+   "tag": "PaymentsToAcquireBusinessesAndInterestInAffiliates",
+   "match": true,
+   "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000008818/us-gaap/PaymentsToAcquireBusinessesAndInterestInAffiliates.json"
+  }
+ ],
+ "headers": [
+  {
+   "company": "Quanta Services, Inc.",
+   "sic": "1731",
+   "state": "TX",
+   "match": true
+  },
+  {
+   "company": "EMCOR Group, Inc.",
+   "sic": "1731",
+   "state": "CT",
+   "match": true
+  },
+  {
+   "company": "Comfort Systems USA, Inc.",
+   "sic": "1731",
+   "state": "TX",
+   "match": true
+  },
+  {
+   "company": "Rollins, Inc.",
+   "sic": "7340",
+   "state": "GA",
+   "match": true
+  },
+  {
+   "company": "Carrier Global Corporation",
+   "sic": "3585",
+   "state": "FL",
+   "match": true
+  },
+  {
+   "company": "MasTec, Inc.",
+   "sic": "1623",
+   "state": "FL",
+   "match": true
+  },
+  {
+   "company": "APi Group Corporation",
+   "sic": "7340",
+   "state": "MN",
+   "match": true
+  },
+  {
+   "company": "IES Holdings, Inc.",
+   "sic": "1731",
+   "state": "TX",
+   "match": true
+  }
+ ]
+}

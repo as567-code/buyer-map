@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useRef, type CSSProperties, type ReactNode } from 'react';
 import { filingUrl, type Buyer } from '../core/dataset.ts';
 import { homeOf, money, percent } from '../core/explain.ts';
 import { latestRevenue, type Scored } from '../core/rank.ts';
@@ -43,7 +43,7 @@ export function Compare({ list, sales, onClose }: Props) {
         </div>
         <p className="note">All bars share one scale here, topping out at {money(max)}.</p>
         <div className="scroll" tabIndex={0} role="group" aria-label="Comparison table">
-          <table>
+          <table style={{ '--n': list.length } as CSSProperties}>
             <thead>
               <tr>
                 <td />

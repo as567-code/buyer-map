@@ -1,0 +1,82 @@
+{
+ "1of5|last-year|10M+": {
+  "rate": 0.3588,
+  "n": 878
+ },
+ "1of5|last-year|under10M": {
+  "rate": 0.2722,
+  "n": 474
+ },
+ "1of5|not-last-year|10M+": {
+  "rate": 0.1674,
+  "n": 2401
+ },
+ "1of5|not-last-year|under10M": {
+  "rate": 0.1233,
+  "n": 1354
+ },
+ "2of5|last-year|10M+": {
+  "rate": 0.5179,
+  "n": 699
+ },
+ "2of5|last-year|under10M": {
+  "rate": 0.3271,
+  "n": 535
+ },
+ "2of5|not-last-year|10M+": {
+  "rate": 0.249,
+  "n": 996
+ },
+ "2of5|not-last-year|under10M": {
+  "rate": 0.1856,
+  "n": 792
+ },
+ "3of5|last-year|10M+": {
+  "rate": 0.5469,
+  "n": 651
+ },
+ "3of5|last-year|under10M": {
+  "rate": 0.4858,
+  "n": 562
+ },
+ "3of5|not-last-year|10M+": {
+  "rate": 0.3454,
+  "n": 527
+ },
+ "3of5|not-last-year|under10M": {
+  "rate": 0.3148,
+  "n": 467
+ },
+ "4of5|last-year|10M+": {
+  "rate": 0.6924,
+  "n": 647
+ },
+ "4of5|last-year|under10M": {
+  "rate": 0.6072,
+  "n": 611
+ },
+ "4of5|not-last-year|10M+": {
+  "rate": 0.4331,
+  "n": 254
+ },
+ "4of5|not-last-year|under10M": {
+  "rate": 0.3421,
+  "n": 228
+ },
+ "5of5|last-year|10M+": {
+  "rate": 0.8082,
+  "n": 657
+ },
+ "5of5|last-year|50M+": {
+  "rate": 0.8871,
+  "n": 496
+ },
+ "5of5|last-year|under10M": {
+  "rate": 0.7199,
+  "n": 739
+ },
+ "none": {
+  "rate": 0.0378,
+  "n": 27305
+ }
+}

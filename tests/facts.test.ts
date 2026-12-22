@@ -52,10 +52,13 @@ test('names lose EDGAR suffixes and shouting, but short initials stay', () => {
   assert.equal(cleanName('PULTEGROUP INC/MI/'), 'Pultegroup Inc');
   assert.equal(cleanName('EMCOR Group, Inc.'), 'EMCOR Group, Inc.');
   assert.equal(cleanName('CASEY’S GENERAL STORES, INC.'), 'Casey’s General Stores, Inc.');
+  assert.equal(cleanName("CAMPBELL'S Co"), "Campbell's Co");
   assert.equal(cleanName('Quad/Graphics, Inc.'), 'Quad/Graphics, Inc.');
   assert.equal(cleanName('Alight, Inc. / Delaware'), 'Alight, Inc.');
   assert.equal(bestName('BUILDERS FIRSTSOURCE, INC.', 'Builders FirstSource, Inc.'), 'Builders FirstSource, Inc.');
-  assert.equal(bestName('MODEXUS SOLUTIONS, INC.', 'Modine Manufacturing Co'), 'Modexus Solutions, Inc.');
+  assert.equal(bestName('MODINE MANUFACTURING COMPANY', 'MODEXUS SOLUTIONS, INC.'), 'Modexus Solutions, Inc.');
+  assert.equal(bestName('Rollins, Inc.', 'ROLLINS INC'), 'Rollins, Inc.');
+  assert.equal(bestName('ROLLINS, INC.', ''), 'Rollins, Inc.');
   assert.ok(sameName('ROLLINS INC', 'Rollins, Inc.'));
   assert.ok(!sameName('Modine Manufacturing Co', 'Modexus Solutions, Inc.'));
 });

@@ -10,6 +10,7 @@ interface Backtest {
   averageAcrossIndustries: Record<string, { industries: number; methods: Record<string, number>; shownOverSpentMost: { points: number; ci: [number, number] } }>;
   industryScoreboard: { clearlyBetter: number; tooCloseToCall: number; clearlyWorse: number };
   repeatByYears: { heldOut: { years: number; rate: number; n: number }[] };
+  openForecast: { year: number; companies: number; boughtSoFar: Record<string, Record<string, number>> };
   sensitivity: Record<string, Record<string, Record<string, number>>>;
 }
 const b = JSON.parse(readFileSync(join(ROOT, 'results/backtest.json'), 'utf8')) as Backtest;
@@ -25,6 +26,7 @@ const none = b.repeatByYears.heldOut[0]!;
 const ind = b.averageAcrossIndustries['10']!;
 const gap = b.heldOut['50']!.gap['spentMostLastYear']!;
 const first = b.sensitivity['valuesAsFirstFiled']!['50']!;
+const open = b.openForecast;
 const text = `## Does past buying predict future buying?
 
 Yes. For each year from ${b.heldOutForecasts[0]} to ${b.heldOutForecasts.at(-1)}, companies were ranked using earlier years only, then checked against what they went on to report. The rule was picked on ${b.tuningForecasts[0]} to ${b.tuningForecasts.at(-1)}. Share of each list that spent at least $1M on acquisitions the next year, with 95% intervals:
@@ -35,6 +37,7 @@ ${names.map(([id, label]) => `| ${label} | ${cell('10', id)} | ${cell('25', id)}
 
 - Companies that bought in all of the last five years bought again ${pc(five.rate)} of the time (${five.n.toLocaleString('en-US')} cases). Those that bought in none did ${pc(none.rate)} of the time.
 - In the top 50, the buying record beats "spent the most last year" by ${(100 * gap.points).toFixed(0)} points (${(100 * gap.ci[0]).toFixed(0)} to ${(100 * gap.ci[1]).toFixed(0)}). Using figures as first filed, before any restatement, the two get ${pc(first['buyingRecord']!)} and ${pc(first['spentMostLastYear']!)}.
+- The ${open.year} forecast is still open. Among the ${open.companies} companies on the site, ${open.boughtSoFar['buyingRecord']!['50']} of the 50 steadiest have already reported at least $1M of acquisition spending this year, against ${open.boughtSoFar['spentMostLastYear']!['50']} of the 50 that spent the most last year.
 - Inside a single industry the gap is smaller, because there are fewer companies to pick from: averaged over ${ind.industries} industries, ${pc(ind.methods['buyingRecord']!)} against ${pc(ind.methods['spentMostLastYear']!)} for the top 10. The list the site shows, after its field and size discounts, gets ${pc(ind.methods['asShown']!)}, which is ${(100 * ind.shownOverSpentMost.points).toFixed(1)} points over "spent the most last year" (${(100 * ind.shownOverSpentMost.ci[0]).toFixed(1)} to ${(100 * ind.shownOverSpentMost.ci[1]).toFixed(1)}). Taken one industry at a time, most are too close to call (${b.industryScoreboard.tooCloseToCall} of ${ind.industries}).
 - ${spot.matched} of ${spot.figures} figures shown on the site matched the SEC's raw response when re-downloaded on ${spot.checkedOn}.
 

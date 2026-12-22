@@ -65,3 +65,30 @@ test('every industry gives the visitor a usable list', () => {
     assert.ok(list.every((s) => s.score > 0 && s.score <= 100 && s.company.spend.slice(-5).some(isPurchase)));
   }
 });
+
+test('the spot check covers at least 15 figures and every one matched', () => {
+  const spot = read<{ figures: number; matched: number; results: { cik: number; year: string; shown: number; match: boolean }[] }>('results/spotcheck.json');
+  assert.ok(spot.figures >= 15);
+  assert.equal(spot.matched, spot.figures);
+  // The checked figures are the ones the site shows today, not leftovers from an older build.
+  const byCik = new Map(data.companies.map((c) => [c.cik, c]));
+  for (const r of spot.results) {
+    const c = byCik.get(r.cik)!;
+    const shown = r.year.endsWith('so far') ? c.ytd![0] : c.spend[Number(r.year) - data.firstYear];
+    assert.equal(shown, r.shown, `${c.name} ${r.year}`);
+  }
+});
+
+test('the README quotes the current results', () => {
+  const readme = readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  for (const m of Object.values(backtest.heldOut['50']!.methods)) {
+    const pc = (x: number) => `${Math.round(100 * x)}%`;
+    assert.ok(readme.includes(`| ${pc(m.precision)} (${pc(m.ci[0])} to ${pc(m.ci[1])}) |`), pc(m.precision));
+  }
+});
+
+test('nothing private is committed with the data', () => {
+  for (const f of ['README.md', 'package.json', 'data/buyers.json', 'results/spotcheck.json', 'src/site/App.tsx', 'scripts/sec.ts']) {
+    assert.doesNotMatch(readFileSync(new URL(`../${f}`, import.meta.url), 'utf8'), /[\w.]+@[\w-]+\.(com|org|net|edu)/, f);
+  }
+});

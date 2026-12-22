@@ -102,11 +102,11 @@ export function Evidence() {
 
       <h3>The gap is smaller inside one industry</h3>
       <p>
-        Each industry has fewer companies to choose from, so every method does well. Averaged over {within.industries} industries, the buying record gets {percent(avg.buyingRecord)} of
+        Each industry has fewer companies to choose from, so the methods land closer together. Averaged over {within.industries} industries, the buying record gets {percent(avg.buyingRecord)} of
         its top 10 right and “spent the most last year” gets {percent(avg.spentMostLastYear)}. The list shown on this page gets {percent(avg.asShown)}, because it gives up a little accuracy to put
         companies in the seller’s own field first. That is {signed(within.shownOverSpentMost.points)} points over the simple pick on average
         ({signed(within.shownOverSpentMost.ci[0]!)} to {signed(within.shownOverSpentMost.ci[1]!)}). Taken one at a time, it is clearly better in {board.clearlyBetter} {board.clearlyBetter === 1 ? 'industry' : 'industries'}, clearly
-        worse in {board.clearlyWorse}, and too close to call in {board.tooCloseToCall}.
+        worse in {board.clearlyWorse || 'none'}, and too close to call in {board.tooCloseToCall}.
       </p>
       <details>
         <summary>Results for every industry</summary>

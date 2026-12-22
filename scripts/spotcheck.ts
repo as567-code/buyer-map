@@ -25,9 +25,12 @@ const add = (c: Buyer, i: number): void => {
   items.push({ company: c.name, cik: c.cik, year: String(data.firstYear + i), shown: c.spend[i]!, accn: f[0], end: f[1], tag: data.tags[f[2]]! });
 };
 
-// The opening result: the latest year for its first eight companies.
+// The opening result: the latest full year, and this year so far, for its first eight companies.
 const opening = rankBuyers(data.companies, { industry: 'hvac', state: 'TX', revenue: 20e6 }, rates, END).slice(0, 8);
-for (const s of opening) add(s.company, END);
+for (const { company: c } of opening) {
+  add(c, END);
+  if (c.ytd) items.push({ company: c.name, cik: c.cik, year: `${data.lastYear + 1} so far`, shown: c.ytd[0], accn: c.ytd[3], end: c.ytd[2], tag: data.tags[0]! });
+}
 // Two companies from other lists, in a year picked by a seeded generator, for ten industries.
 const random = seeded(2026);
 const seen = new Set(opening.map((s) => s.company.cik));

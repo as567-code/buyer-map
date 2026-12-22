@@ -5,6 +5,27 @@ Describe a business (industry, state, yearly sales) and get a ranked list of pub
 Independent project, not affiliated with OffDeal. Built with Claude Code.
 
 <!-- results:start -->
+## Does past buying predict future buying?
+
+Yes. For each year from 2020 to 2025, companies were ranked using earlier years only, then checked against what they went on to report. The rule was picked on 2014 to 2019. Share of each list that spent at least $1M on acquisitions the next year, with 95% intervals:
+
+| Ranked by | Top 10 | Top 25 | Top 50 |
+| --- | --- | --- | --- |
+| **Steadiest buying record (used here)** | 98% (90% to 100%) | 93% (89% to 98%) | 91% (86% to 95%) |
+| Spent the most last year | 78% (65% to 88%) | 75% (66% to 82%) | 73% (66% to 78%) |
+| Bought anything last year | 57% (55% to 58%) | 57% (55% to 58%) | 57% (55% to 58%) |
+| Largest by sales | 72% (42% to 93%) | 54% (37% to 70%) | 53% (41% to 63%) |
+| Largest by assets | 18% (3% to 40%) | 27% (15% to 39%) | 29% (20% to 39%) |
+
+- Companies that bought in all of the last five years bought again 79% of the time (1,892 cases). Those that bought in none did 4% of the time.
+- In the top 50, the buying record beats "spent the most last year" by 18 points (12 to 25). Using figures as first filed, before any restatement, the two get 91% and 72%.
+- The 2026 forecast is still open. Among the 989 companies on the site, 46 of the 50 steadiest have already reported at least $1M of acquisition spending this year, against 35 of the 50 that spent the most last year.
+- Inside a single industry the gap is smaller, because there are fewer companies to pick from: averaged over 28 industries, 81% against 75% for the top 10. The list the site shows, after its field and size discounts, gets 79%, which is 4.2 points over "spent the most last year" (1.8 to 7.2). Taken one industry at a time, most are too close to call (26 of 28).
+- 39 of 39 figures shown on the site matched the SEC's raw response when re-downloaded on 2026-12-22.
+
+The rule was the best of five simple candidates on the tuning years (`ruleChoiceOnTuningYears` in the results file). An early exploratory run printed both periods side by side before the rule was fixed, so read the held-out figures as a strong check, not a sealed one.
+
+Full results, by year and by industry, are in [`results/backtest.json`](results/backtest.json).
 <!-- results:end -->
 
 ## How the ranking works
@@ -28,7 +49,7 @@ Problems handled along the way, each counted in [`results/cleaning.json`](result
 - companies that use a second-choice tag, or leave the main line at zero and report the payment elsewhere
 - negative amounts, which can be a sign slip or a target that came with more cash than it cost
 - amounts filed in the wrong unit
-- a quarterly report that labels one quarter's figure with full-year dates and so replaces the correct annual figure
+- a quarterly report that labels one quarter's figure with full-year dates, which then replaces the correct annual figure in the SEC's yearly files
 - parents and subsidiaries that file the same numbers
 - renamed companies, blank-check shells, and one-off giant deals
 - figures restated later (the backtest is also run on values as first filed)

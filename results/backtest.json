@@ -1,0 +1,10135 @@
+{
+ "dataPulled": "2026-12-22",
+ "question": "Using only data through year N, which companies report at least $1M of acquisition spending in year N+1?",
+ "tuningForecasts": [
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019
+ ],
+ "heldOutForecasts": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "bootstrap": {
+  "draws": 1000,
+  "unit": "company, with all its years",
+  "interval": "95%"
+ },
+ "baseRate": 0.1557,
+ "averageFilers": 6878.8333,
+ "heldOut": {
+  "10": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.9833,
+     "ci": [
+      0.9,
+      1
+     ],
+     "byYear": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0.9
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7833,
+     "ci": [
+      0.65,
+      0.8833
+     ],
+     "byYear": [
+      0.7,
+      0.9,
+      0.8,
+      0.7,
+      0.7,
+      0.9
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.5676,
+     "ci": [
+      0.5518,
+      0.5821
+     ],
+     "byYear": [
+      0.5262,
+      0.6557,
+      0.5842,
+      0.5115,
+      0.5586,
+      0.5695
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.7167,
+     "ci": [
+      0.4167,
+      0.9333
+     ],
+     "byYear": [
+      0.8,
+      0.8,
+      0.8,
+      0.6,
+      0.6,
+      0.7
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.1833,
+     "ci": [
+      0.0333,
+      0.4
+     ],
+     "byYear": [
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.1
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.2,
+     "ci": [
+      0.0833,
+      0.3167
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.4157,
+     "ci": [
+      0.34,
+      0.4406
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.2667,
+     "ci": [
+      0.05,
+      0.55
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.8,
+     "ci": [
+      0.5833,
+      0.95
+     ]
+    }
+   }
+  },
+  "25": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.9333,
+     "ci": [
+      0.8867,
+      0.98
+     ],
+     "byYear": [
+      0.88,
+      0.96,
+      0.96,
+      0.92,
+      0.96,
+      0.92
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7533,
+     "ci": [
+      0.66,
+      0.82
+     ],
+     "byYear": [
+      0.72,
+      0.84,
+      0.8,
+      0.72,
+      0.6,
+      0.84
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.5676,
+     "ci": [
+      0.5518,
+      0.5821
+     ],
+     "byYear": [
+      0.5262,
+      0.6557,
+      0.5842,
+      0.5115,
+      0.5586,
+      0.5695
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.54,
+     "ci": [
+      0.3733,
+      0.7
+     ],
+     "byYear": [
+      0.52,
+      0.64,
+      0.56,
+      0.52,
+      0.56,
+      0.44
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.2667,
+     "ci": [
+      0.1467,
+      0.3867
+     ],
+     "byYear": [
+      0.32,
+      0.32,
+      0.36,
+      0.28,
+      0.16,
+      0.16
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.18,
+     "ci": [
+      0.1133,
+      0.2733
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.3657,
+     "ci": [
+      0.3217,
+      0.4113
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.3933,
+     "ci": [
+      0.24,
+      0.5667
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.6667,
+     "ci": [
+      0.5467,
+      0.8
+     ]
+    }
+   }
+  },
+  "50": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.9067,
+     "ci": [
+      0.86,
+      0.9467
+     ],
+     "byYear": [
+      0.86,
+      0.94,
+      0.9,
+      0.86,
+      0.94,
+      0.94
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7267,
+     "ci": [
+      0.6567,
+      0.7833
+     ],
+     "byYear": [
+      0.7,
+      0.78,
+      0.74,
+      0.7,
+      0.7,
+      0.74
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.5676,
+     "ci": [
+      0.5518,
+      0.5821
+     ],
+     "byYear": [
+      0.5262,
+      0.6557,
+      0.5842,
+      0.5115,
+      0.5586,
+      0.5695
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.53,
+     "ci": [
+      0.4133,
+      0.6333
+     ],
+     "byYear": [
+      0.48,
+      0.56,
+      0.58,
+      0.54,
+      0.48,
+      0.54
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.29,
+     "ci": [
+      0.2033,
+      0.3933
+     ],
+     "byYear": [
+      0.28,
+      0.36,
+      0.36,
+      0.26,
+      0.24,
+      0.24
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.18,
+     "ci": [
+      0.1233,
+      0.2467
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.339,
+     "ci": [
+      0.2959,
+      0.3781
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.3767,
+     "ci": [
+      0.27,
+      0.5
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.6167,
+     "ci": [
+      0.51,
+      0.71
+     ]
+    }
+   }
+  }
+ },
+ "tuning": {
+  "10": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.9667,
+     "ci": [
+      0.8667,
+      1
+     ],
+     "byYear": [
+      1,
+      1,
+      1,
+      0.9,
+      0.9,
+      1
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7667,
+     "ci": [
+      0.6333,
+      0.8667
+     ],
+     "byYear": [
+      1,
+      0.8,
+      0.9,
+      0.6,
+      0.5,
+      0.8
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.6087,
+     "ci": [
+      0.5944,
+      0.6219
+     ],
+     "byYear": [
+      0.6501,
+      0.6181,
+      0.5783,
+      0.6039,
+      0.6119,
+      0.5897
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.6833,
+     "ci": [
+      0.4333,
+      0.9167
+     ],
+     "byYear": [
+      0.5,
+      0.5,
+      0.7,
+      0.7,
+      0.8,
+      0.9
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.2,
+     "ci": [
+      0.0167,
+      0.5167
+     ],
+     "byYear": [
+      0.2,
+      0.2,
+      0.1,
+      0.3,
+      0.2,
+      0.2
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.2,
+     "ci": [
+      0.0667,
+      0.3167
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.358,
+     "ci": [
+      0.2496,
+      0.3965
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.2833,
+     "ci": [
+      0.0167,
+      0.5167
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.7667,
+     "ci": [
+      0.4333,
+      0.9333
+     ]
+    }
+   }
+  },
+  "25": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.9267,
+     "ci": [
+      0.8733,
+      0.9667
+     ],
+     "byYear": [
+      0.96,
+      1,
+      0.92,
+      0.88,
+      0.88,
+      0.92
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7333,
+     "ci": [
+      0.6533,
+      0.8067
+     ],
+     "byYear": [
+      0.8,
+      0.88,
+      0.68,
+      0.76,
+      0.56,
+      0.72
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.6087,
+     "ci": [
+      0.5944,
+      0.6219
+     ],
+     "byYear": [
+      0.6501,
+      0.6181,
+      0.5783,
+      0.6039,
+      0.6119,
+      0.5897
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.6,
+     "ci": [
+      0.44,
+      0.7867
+     ],
+     "byYear": [
+      0.64,
+      0.6,
+      0.56,
+      0.64,
+      0.64,
+      0.52
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.36,
+     "ci": [
+      0.2,
+      0.5
+     ],
+     "byYear": [
+      0.36,
+      0.32,
+      0.36,
+      0.36,
+      0.44,
+      0.32
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.1933,
+     "ci": [
+      0.1067,
+      0.28
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.318,
+     "ci": [
+      0.2679,
+      0.3571
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.3267,
+     "ci": [
+      0.14,
+      0.48
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.5667,
+     "ci": [
+      0.42,
+      0.7267
+     ]
+    }
+   }
+  },
+  "50": {
+   "methods": {
+    "buyingRecord": {
+     "precision": 0.92,
+     "ci": [
+      0.88,
+      0.9533
+     ],
+     "byYear": [
+      0.94,
+      0.96,
+      0.9,
+      0.92,
+      0.92,
+      0.88
+     ]
+    },
+    "spentMostLastYear": {
+     "precision": 0.7433,
+     "ci": [
+      0.6867,
+      0.7967
+     ],
+     "byYear": [
+      0.76,
+      0.86,
+      0.64,
+      0.7,
+      0.7,
+      0.8
+     ]
+    },
+    "boughtLastYear": {
+     "precision": 0.6087,
+     "ci": [
+      0.5944,
+      0.6219
+     ],
+     "byYear": [
+      0.6501,
+      0.6181,
+      0.5783,
+      0.6039,
+      0.6119,
+      0.5897
+     ]
+    },
+    "largestByRevenue": {
+     "precision": 0.6033,
+     "ci": [
+      0.48,
+      0.7033
+     ],
+     "byYear": [
+      0.58,
+      0.58,
+      0.56,
+      0.7,
+      0.64,
+      0.56
+     ]
+    },
+    "largestByAssets": {
+     "precision": 0.32,
+     "ci": [
+      0.2167,
+      0.4333
+     ],
+     "byYear": [
+      0.32,
+      0.28,
+      0.32,
+      0.3,
+      0.36,
+      0.34
+     ]
+    }
+   },
+   "gap": {
+    "spentMostLastYear": {
+     "points": 0.1767,
+     "ci": [
+      0.12,
+      0.2333
+     ]
+    },
+    "boughtLastYear": {
+     "points": 0.3113,
+     "ci": [
+      0.2741,
+      0.3465
+     ]
+    },
+    "largestByRevenue": {
+     "points": 0.3167,
+     "ci": [
+      0.2133,
+      0.44
+     ]
+    },
+    "largestByAssets": {
+     "points": 0.6,
+     "ci": [
+      0.49,
+      0.7
+     ]
+    }
+   }
+  }
+ },
+ "ruleChoiceOnTuningYears": {
+  "buyingYearsOnly": {
+   "10": 0.8147,
+   "25": 0.8147,
+   "50": 0.8147
+  },
+  "thenSpentLastYear": {
+   "10": 0.9,
+   "25": 0.86,
+   "50": 0.8467
+  },
+  "thenTypicalYear": {
+   "10": 0.9167,
+   "25": 0.9,
+   "50": 0.87
+  },
+  "sumOfLogSpending": {
+   "10": 0.95,
+   "25": 0.8933,
+   "50": 0.9
+  },
+  "repeatRateThenQuietestYear": {
+   "10": 0.9667,
+   "25": 0.9267,
+   "50": 0.92
+  }
+ },
+ "averageAcrossIndustries": {
+  "10": {
+   "industries": 28,
+   "methods": {
+    "buyingRecord": 0.8101,
+    "spentMostLastYear": 0.7451,
+    "boughtLastYear": 0.652,
+    "largestByRevenue": 0.6494,
+    "largestByAssets": 0.6161,
+    "asShown": 0.7875
+   },
+   "recordOverSpentMost": {
+    "points": 0.065,
+    "ci": [
+     0.0354,
+     0.0974
+    ]
+   },
+   "shownOverSpentMost": {
+    "points": 0.0424,
+    "ci": [
+     0.0184,
+     0.0717
+    ]
+   }
+  },
+  "25": {
+   "industries": 26,
+   "methods": {
+    "buyingRecord": 0.6641,
+    "spentMostLastYear": 0.6296,
+    "boughtLastYear": 0.5909,
+    "largestByRevenue": 0.5721,
+    "largestByAssets": 0.5653,
+    "asShown": 0.6517
+   },
+   "recordOverSpentMost": {
+    "points": 0.0345,
+    "ci": [
+     0.0182,
+     0.0475
+    ]
+   },
+   "shownOverSpentMost": {
+    "points": 0.022,
+    "ci": [
+     0.0072,
+     0.0336
+    ]
+   }
+  },
+  "50": {
+   "industries": 13,
+   "methods": {
+    "buyingRecord": 0.5933,
+    "spentMostLastYear": 0.5613,
+    "boughtLastYear": 0.5322,
+    "largestByRevenue": 0.5282,
+    "largestByAssets": 0.5179,
+    "asShown": 0.5795
+   },
+   "recordOverSpentMost": {
+    "points": 0.032,
+    "ci": [
+     0.0177,
+     0.042
+    ]
+   },
+   "shownOverSpentMost": {
+    "points": 0.0181,
+    "ci": [
+     0.0049,
+     0.0291
+    ]
+   }
+  }
+ },
+ "industryScoreboard": {
+  "industries": 28,
+  "clearlyBetter": 2,
+  "tooCloseToCall": 26,
+  "clearlyWorse": 0
+ },
+ "industries": [
+  {
+   "id": "hvac",
+   "label": "HVAC contractor",
+   "averagePool": 34.1667,
+   "baseRate": 0.5058,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9,
+       "ci": [
+        0.6667,
+        1
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.8,
+        0.9,
+        1,
+        1
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.9,
+       "ci": [
+        0.7,
+        0.9833
+       ],
+       "byYear": [
+        0.8,
+        1,
+        0.9,
+        0.8,
+        1,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7688,
+       "ci": [
+        0.6262,
+        0.8704
+       ],
+       "byYear": [
+        0.6471,
+        0.8462,
+        0.6316,
+        0.8125,
+        0.8182,
+        0.8571
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7667,
+       "ci": [
+        0.5833,
+        0.9667
+       ],
+       "byYear": [
+        0.5,
+        0.9,
+        0.6,
+        0.9,
+        0.9,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.7667,
+       "ci": [
+        0.45,
+        0.95
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.7,
+        0.8,
+        0.8,
+        0.8
+       ]
+      },
+      "asShown": {
+       "precision": 0.9,
+       "ci": [
+        0.7,
+        1
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.8,
+        0.9,
+        1,
+        1
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.05,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0,
+       "ci": [
+        -0.0667,
+        0.1
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1312,
+       "ci": [
+        0.0305,
+        0.227
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1333,
+       "ci": [
+        -0.0333,
+        0.2833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1333,
+       "ci": [
+        -0.0167,
+        0.4333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6533,
+       "ci": [
+        0.46,
+        0.8267
+       ],
+       "byYear": [
+        0.52,
+        0.64,
+        0.56,
+        0.68,
+        0.76,
+        0.76
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6255,
+       "ci": [
+        0.4401,
+        0.8111
+       ],
+       "byYear": [
+        0.4987,
+        0.5916,
+        0.5262,
+        0.664,
+        0.7323,
+        0.74
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.62,
+       "ci": [
+        0.4379,
+        0.7884
+       ],
+       "byYear": [
+        0.48,
+        0.5916,
+        0.5314,
+        0.64,
+        0.7371,
+        0.74
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.64,
+       "ci": [
+        0.4467,
+        0.8
+       ],
+       "byYear": [
+        0.48,
+        0.6,
+        0.56,
+        0.72,
+        0.76,
+        0.72
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.62,
+       "ci": [
+        0.4333,
+        0.7867
+       ],
+       "byYear": [
+        0.48,
+        0.6,
+        0.56,
+        0.68,
+        0.68,
+        0.72
+       ]
+      },
+      "asShown": {
+       "precision": 0.6467,
+       "ci": [
+        0.46,
+        0.8267
+       ],
+       "byYear": [
+        0.52,
+        0.64,
+        0.56,
+        0.64,
+        0.76,
+        0.76
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0067,
+       "ci": [
+        -0.0133,
+        0.02
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0212,
+       "ci": [
+        -0.0096,
+        0.0517
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0266,
+       "ci": [
+        0.0004,
+        0.0647
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0067,
+       "ci": [
+        -0.02,
+        0.0733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0267,
+       "ci": [
+        -0.0067,
+        0.1
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "plumbing",
+   "label": "Plumbing contractor",
+   "averagePool": 38,
+   "baseRate": 0.4909,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8167,
+       "ci": [
+        0.5833,
+        0.9833
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.7,
+        0.9,
+        0.9,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.8,
+       "ci": [
+        0.6167,
+        0.9167
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.7,
+        0.8,
+        0.8
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6499,
+       "ci": [
+        0.5204,
+        0.7622
+       ],
+       "byYear": [
+        0.5417,
+        0.7222,
+        0.5238,
+        0.7059,
+        0.6667,
+        0.7391
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7167,
+       "ci": [
+        0.5,
+        0.8833
+       ],
+       "byYear": [
+        0.5,
+        0.8,
+        0.6,
+        0.9,
+        0.8,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6667,
+       "ci": [
+        0.3667,
+        0.8667
+       ],
+       "byYear": [
+        0.7,
+        0.6,
+        0.5,
+        0.8,
+        0.7,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.8667,
+       "ci": [
+        0.6333,
+        0.9833
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.8,
+        0.9,
+        0.9,
+        1
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.05,
+       "ci": [
+        -0.0333,
+        0.1
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0667,
+       "ci": [
+        -0.05,
+        0.1833
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2168,
+       "ci": [
+        0.0781,
+        0.3021
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.15,
+       "ci": [
+        -0.0333,
+        0.3333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.2,
+       "ci": [
+        0.0167,
+        0.4833
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6267,
+       "ci": [
+        0.44,
+        0.7667
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.48,
+        0.68,
+        0.72,
+        0.68
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6253,
+       "ci": [
+        0.4297,
+        0.7805
+       ],
+       "byYear": [
+        0.56,
+        0.6188,
+        0.4743,
+        0.6565,
+        0.72,
+        0.7222
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6008,
+       "ci": [
+        0.4229,
+        0.7284
+       ],
+       "byYear": [
+        0.5309,
+        0.6188,
+        0.4827,
+        0.6171,
+        0.6667,
+        0.6884
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6133,
+       "ci": [
+        0.42,
+        0.7533
+       ],
+       "byYear": [
+        0.56,
+        0.6,
+        0.48,
+        0.68,
+        0.76,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.62,
+       "ci": [
+        0.4267,
+        0.7267
+       ],
+       "byYear": [
+        0.56,
+        0.68,
+        0.48,
+        0.72,
+        0.68,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.6333,
+       "ci": [
+        0.4533,
+        0.7933
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.48,
+        0.68,
+        0.76,
+        0.68
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.0133,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.008,
+       "ci": [
+        -0.028,
+        0.054
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0326,
+       "ci": [
+        -0.0027,
+        0.0908
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.02,
+       "ci": [
+        -0.0267,
+        0.08
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0133,
+       "ci": [
+        -0.0267,
+        0.1333
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "electrical",
+   "label": "Electrical contractor",
+   "averagePool": 40.3333,
+   "baseRate": 0.505,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9333,
+       "ci": [
+        0.6833,
+        1
+       ],
+       "byYear": [
+        0.9,
+        1,
+        0.9,
+        1,
+        0.9,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.85,
+       "ci": [
+        0.7167,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        1,
+        0.7,
+        0.8,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7288,
+       "ci": [
+        0.6113,
+        0.8183
+       ],
+       "byYear": [
+        0.6842,
+        0.8824,
+        0.6923,
+        0.6522,
+        0.6522,
+        0.8095
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7167,
+       "ci": [
+        0.4833,
+        0.9167
+       ],
+       "byYear": [
+        0.6,
+        0.7,
+        0.8,
+        0.7,
+        0.7,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6,
+       "ci": [
+        0.3167,
+        0.8333
+       ],
+       "byYear": [
+        0.5,
+        0.5,
+        0.7,
+        0.5,
+        0.7,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.95,
+       "ci": [
+        0.7333,
+        1
+       ],
+       "byYear": [
+        1,
+        1,
+        0.9,
+        1,
+        0.9,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0167,
+       "ci": [
+        -0.05,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1,
+       "ci": [
+        -0.05,
+        0.1833
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2212,
+       "ci": [
+        0.0774,
+        0.2804
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2333,
+       "ci": [
+        0,
+        0.4167
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.35,
+       "ci": [
+        0.0667,
+        0.6
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.68,
+       "ci": [
+        0.4867,
+        0.8333
+       ],
+       "byYear": [
+        0.56,
+        0.8,
+        0.68,
+        0.64,
+        0.64,
+        0.76
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6571,
+       "ci": [
+        0.4711,
+        0.8358
+       ],
+       "byYear": [
+        0.5684,
+        0.7333,
+        0.68,
+        0.6475,
+        0.6,
+        0.7133
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6521,
+       "ci": [
+        0.4631,
+        0.7885
+       ],
+       "byYear": [
+        0.5429,
+        0.7164,
+        0.6923,
+        0.6188,
+        0.62,
+        0.7221
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.64,
+       "ci": [
+        0.4267,
+        0.7867
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.68,
+        0.6,
+        0.64,
+        0.72
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6333,
+       "ci": [
+        0.44,
+        0.7667
+       ],
+       "byYear": [
+        0.52,
+        0.68,
+        0.76,
+        0.6,
+        0.56,
+        0.68
+       ]
+      },
+      "asShown": {
+       "precision": 0.68,
+       "ci": [
+        0.4867,
+        0.8467
+       ],
+       "byYear": [
+        0.56,
+        0.76,
+        0.68,
+        0.64,
+        0.68,
+        0.76
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.02,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0229,
+       "ci": [
+        -0.0246,
+        0.0535
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0279,
+       "ci": [
+        -0.0056,
+        0.0834
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.04,
+       "ci": [
+        0,
+        0.1267
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0467,
+       "ci": [
+        -0.0067,
+        0.1733
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "roofing",
+   "label": "Roofing contractor",
+   "averagePool": 35.8333,
+   "baseRate": 0.5585,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.95,
+       "ci": [
+        0.75,
+        1
+       ],
+       "byYear": [
+        0.8,
+        1,
+        1,
+        1,
+        1,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.85,
+       "ci": [
+        0.7333,
+        0.95
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.9,
+        0.9,
+        1,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7785,
+       "ci": [
+        0.6727,
+        0.8553
+       ],
+       "byYear": [
+        0.5909,
+        0.875,
+        0.7391,
+        0.8571,
+        0.8261,
+        0.7826
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6667,
+       "ci": [
+        0.4667,
+        0.8667
+       ],
+       "byYear": [
+        0.4,
+        0.7,
+        0.8,
+        0.7,
+        0.7,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5667,
+       "ci": [
+        0.3,
+        0.8167
+       ],
+       "byYear": [
+        0.4,
+        0.5,
+        0.6,
+        0.6,
+        0.6,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.95,
+       "ci": [
+        0.7667,
+        1
+       ],
+       "byYear": [
+        0.9,
+        1,
+        0.9,
+        1,
+        1,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.0333,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1,
+       "ci": [
+        -0.0167,
+        0.1667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1715,
+       "ci": [
+        0.0556,
+        0.2289
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2833,
+       "ci": [
+        0.0667,
+        0.4667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.3833,
+       "ci": [
+        0.1,
+        0.6167
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7267,
+       "ci": [
+        0.54,
+        0.88
+       ],
+       "byYear": [
+        0.56,
+        0.72,
+        0.76,
+        0.8,
+        0.8,
+        0.72
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6985,
+       "ci": [
+        0.5077,
+        0.8747
+       ],
+       "byYear": [
+        0.5723,
+        0.6725,
+        0.6933,
+        0.7429,
+        0.7686,
+        0.7413
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6972,
+       "ci": [
+        0.5081,
+        0.8338
+       ],
+       "byYear": [
+        0.5457,
+        0.6725,
+        0.7046,
+        0.7429,
+        0.776,
+        0.7413
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6867,
+       "ci": [
+        0.5,
+        0.8067
+       ],
+       "byYear": [
+        0.52,
+        0.64,
+        0.76,
+        0.72,
+        0.72,
+        0.76
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6733,
+       "ci": [
+        0.4933,
+        0.7933
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.76,
+        0.76,
+        0.68,
+        0.64
+       ]
+      },
+      "asShown": {
+       "precision": 0.7333,
+       "ci": [
+        0.5289,
+        0.8867
+       ],
+       "byYear": [
+        0.56,
+        0.72,
+        0.76,
+        0.8,
+        0.84,
+        0.72
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.0133,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0348,
+       "ci": [
+        -0.0245,
+        0.0531
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0362,
+       "ci": [
+        -0.0021,
+        0.0712
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0467,
+       "ci": [
+        -0.0067,
+        0.1667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.06,
+       "ci": [
+        0,
+        0.1933
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "fire-safety",
+   "label": "Fire and life safety",
+   "averagePool": 41.6667,
+   "baseRate": 0.4651,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9333,
+       "ci": [
+        0.7333,
+        1
+       ],
+       "byYear": [
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        1,
+        1
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.8333,
+       "ci": [
+        0.7,
+        0.95
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        1,
+        0.7,
+        0.8,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7161,
+       "ci": [
+        0.5989,
+        0.8143
+       ],
+       "byYear": [
+        0.6957,
+        0.7619,
+        0.68,
+        0.6364,
+        0.75,
+        0.7727
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7833,
+       "ci": [
+        0.6,
+        0.95
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.9,
+        0.8,
+        0.8,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6167,
+       "ci": [
+        0.35,
+        0.8333
+       ],
+       "byYear": [
+        0.6,
+        0.7,
+        0.8,
+        0.6,
+        0.5,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.9333,
+       "ci": [
+        0.7333,
+        1
+       ],
+       "byYear": [
+        0.9,
+        0.9,
+        1,
+        0.9,
+        0.9,
+        1
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.05,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1,
+       "ci": [
+        -0.05,
+        0.2
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2172,
+       "ci": [
+        0.0842,
+        0.2872
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.15,
+       "ci": [
+        -0.05,
+        0.3
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.3167,
+       "ci": [
+        0.05,
+        0.55
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6733,
+       "ci": [
+        0.4867,
+        0.8533
+       ],
+       "byYear": [
+        0.64,
+        0.76,
+        0.68,
+        0.6,
+        0.68,
+        0.68
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6568,
+       "ci": [
+        0.4503,
+        0.8467
+       ],
+       "byYear": [
+        0.68,
+        0.6905,
+        0.68,
+        0.568,
+        0.636,
+        0.686
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6567,
+       "ci": [
+        0.451,
+        0.7889
+       ],
+       "byYear": [
+        0.6578,
+        0.6905,
+        0.68,
+        0.5714,
+        0.6545,
+        0.686
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.68,
+       "ci": [
+        0.4533,
+        0.84
+       ],
+       "byYear": [
+        0.6,
+        0.72,
+        0.76,
+        0.64,
+        0.68,
+        0.68
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6667,
+       "ci": [
+        0.4467,
+        0.8
+       ],
+       "byYear": [
+        0.56,
+        0.72,
+        0.76,
+        0.64,
+        0.64,
+        0.68
+       ]
+      },
+      "asShown": {
+       "precision": 0.6667,
+       "ci": [
+        0.4867,
+        0.8467
+       ],
+       "byYear": [
+        0.64,
+        0.68,
+        0.68,
+        0.6,
+        0.72,
+        0.68
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0067,
+       "ci": [
+        -0.04,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0099,
+       "ci": [
+        -0.0248,
+        0.0574
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.01,
+       "ci": [
+        -0.0022,
+        0.0789
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.0133,
+       "ci": [
+        -0.04,
+        0.0733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0,
+       "ci": [
+        -0.0267,
+        0.14
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "landscaping",
+   "label": "Landscaping",
+   "averagePool": 23.5,
+   "baseRate": 0.5431,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8333,
+       "ci": [
+        0.5833,
+        0.95
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.9,
+        0.9,
+        0.8,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7833,
+       "ci": [
+        0.5538,
+        0.9167
+       ],
+       "byYear": [
+        0.7,
+        0.7,
+        0.8,
+        0.8,
+        0.8,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7702,
+       "ci": [
+        0.5622,
+        0.8592
+       ],
+       "byYear": [
+        0.7143,
+        0.7143,
+        0.8667,
+        0.75,
+        0.6667,
+        0.9091
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.65,
+       "ci": [
+        0.3833,
+        0.8333
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.7,
+        0.6,
+        0.6,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5333,
+       "ci": [
+        0.3667,
+        0.7833
+       ],
+       "byYear": [
+        0.5,
+        0.6,
+        0.6,
+        0.5,
+        0.4,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.85,
+       "ci": [
+        0.575,
+        0.95
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.9,
+        0.8,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0167,
+       "ci": [
+        -0.05,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0667,
+       "ci": [
+        -0.0361,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0798,
+       "ci": [
+        -0.0211,
+        0.1382
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2,
+       "ci": [
+        0,
+        0.4167
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.3167,
+       "ci": [
+        0.0333,
+        0.45
+       ]
+      }
+     }
+    },
+    "25": null,
+    "50": null
+   }
+  },
+  {
+   "id": "pest-cleaning",
+   "label": "Pest control or commercial cleaning",
+   "averagePool": 23.3333,
+   "baseRate": 0.5517,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9,
+       "ci": [
+        0.6,
+        0.95
+       ],
+       "byYear": [
+        1,
+        0.9,
+        1,
+        1,
+        0.6,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7667,
+       "ci": [
+        0.5718,
+        0.8833
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.9,
+        0.8,
+        0.6,
+        0.8
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7564,
+       "ci": [
+        0.5758,
+        0.8459
+       ],
+       "byYear": [
+        0.8571,
+        0.75,
+        0.8667,
+        0.7647,
+        0.5,
+        0.8
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6833,
+       "ci": [
+        0.4167,
+        0.8667
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.7,
+        0.6,
+        0.6,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6833,
+       "ci": [
+        0.4167,
+        0.85
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.8,
+        0.6,
+        0.6,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.7667,
+       "ci": [
+        0.5833,
+        0.9
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        1,
+        0.8,
+        0.6,
+        0.7
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.1333,
+       "ci": [
+        -0.1667,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0,
+       "ci": [
+        -0.0659,
+        0.1
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0102,
+       "ci": [
+        -0.0487,
+        0.1151
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0833,
+       "ci": [
+        -0.0333,
+        0.3167
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0833,
+       "ci": [
+        -0.0333,
+        0.3167
+       ]
+      }
+     }
+    },
+    "25": null,
+    "50": null
+   }
+  },
+  {
+   "id": "waste",
+   "label": "Waste and environmental services",
+   "averagePool": 28.3333,
+   "baseRate": 0.4442,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8167,
+       "ci": [
+        0.55,
+        0.9667
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.9,
+        0.7,
+        0.9,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.85,
+       "ci": [
+        0.5342,
+        0.95
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.9,
+        0.7,
+        0.9,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6898,
+       "ci": [
+        0.491,
+        0.8027
+       ],
+       "byYear": [
+        0.55,
+        0.7143,
+        0.6667,
+        0.6364,
+        0.7143,
+        0.8571
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.75,
+       "ci": [
+        0.5167,
+        0.9333
+       ],
+       "byYear": [
+        0.7,
+        0.7,
+        0.7,
+        0.6,
+        0.9,
+        0.9
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.7,
+       "ci": [
+        0.5,
+        0.9
+       ],
+       "byYear": [
+        0.6,
+        0.9,
+        0.6,
+        0.6,
+        0.8,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.8167,
+       "ci": [
+        0.55,
+        0.95
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.9,
+        0.7,
+        0.9,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.1,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0333,
+       "ci": [
+        -0.0867,
+        0.0667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1269,
+       "ci": [
+        0.0189,
+        0.2114
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0667,
+       "ci": [
+        -0.05,
+        0.1833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1167,
+       "ci": [
+        -0.0333,
+        0.25
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5,
+       "ci": [
+        0.38,
+        0.6867
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.44,
+        0.48,
+        0.56,
+        0.52
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.4782,
+       "ci": [
+        0.3633,
+        0.677
+       ],
+       "byYear": [
+        0.4571,
+        0.488,
+        0.424,
+        0.448,
+        0.5323,
+        0.52
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4776,
+       "ci": [
+        0.3637,
+        0.6612
+       ],
+       "byYear": [
+        0.4622,
+        0.488,
+        0.425,
+        0.4447,
+        0.5257,
+        0.52
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5,
+       "ci": [
+        0.3867,
+        0.7
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.44,
+        0.48,
+        0.56,
+        0.52
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5,
+       "ci": [
+        0.3867,
+        0.6933
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.44,
+        0.48,
+        0.56,
+        0.52
+       ]
+      },
+      "asShown": {
+       "precision": 0.496,
+       "ci": [
+        0.379,
+        0.6867
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.44,
+        0.48,
+        0.536,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.004,
+       "ci": [
+        -0.0133,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0178,
+       "ci": [
+        -0.005,
+        0.037
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0184,
+       "ci": [
+        -0.0001,
+        0.047
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.004,
+       "ci": [
+        -0.0333,
+        0.0133
+       ]
+      },
+      "largestByAssets": {
+       "points": -0.004,
+       "ci": [
+        -0.0333,
+        0.0067
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "paving",
+   "label": "Paving and civil construction",
+   "averagePool": 34.5,
+   "baseRate": 0.4268,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.75,
+       "ci": [
+        0.55,
+        0.8833
+       ],
+       "byYear": [
+        0.5,
+        0.8,
+        0.9,
+        0.7,
+        0.8,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7333,
+       "ci": [
+        0.5262,
+        0.85
+       ],
+       "byYear": [
+        0.4,
+        0.8,
+        0.8,
+        0.6,
+        0.9,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.671,
+       "ci": [
+        0.515,
+        0.7739
+       ],
+       "byYear": [
+        0.4,
+        0.7273,
+        0.6667,
+        0.6,
+        0.75,
+        0.8824
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6,
+       "ci": [
+        0.4,
+        0.8167
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.5,
+        0.4,
+        0.8,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6167,
+       "ci": [
+        0.3833,
+        0.8167
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.6,
+        0.4,
+        0.8,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.7667,
+       "ci": [
+        0.55,
+        0.8833
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.9,
+        0.6,
+        0.8,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0167,
+       "ci": [
+        -0.0667,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0333,
+       "ci": [
+        -0.0704,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0956,
+       "ci": [
+        -0.0163,
+        0.1788
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        -0.0333,
+        0.3333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.15,
+       "ci": [
+        -0.0333,
+        0.3167
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5133,
+       "ci": [
+        0.38,
+        0.6867
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.48,
+        0.48,
+        0.64,
+        0.68
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.4923,
+       "ci": [
+        0.3572,
+        0.6673
+       ],
+       "byYear": [
+        0.327,
+        0.4133,
+        0.4842,
+        0.4753,
+        0.58,
+        0.6738
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4924,
+       "ci": [
+        0.3585,
+        0.6637
+       ],
+       "byYear": [
+        0.327,
+        0.4133,
+        0.4952,
+        0.4653,
+        0.58,
+        0.6738
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4867,
+       "ci": [
+        0.36,
+        0.6467
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.48,
+        0.44,
+        0.6,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4933,
+       "ci": [
+        0.3533,
+        0.6267
+       ],
+       "byYear": [
+        0.32,
+        0.48,
+        0.44,
+        0.52,
+        0.6,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.5278,
+       "ci": [
+        0.3777,
+        0.68
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.52,
+        0.52,
+        0.64,
+        0.6867
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0144,
+       "ci": [
+        -0.0267,
+        0.0227
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0355,
+       "ci": [
+        -0.0045,
+        0.0639
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0353,
+       "ci": [
+        -0.0026,
+        0.0615
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0411,
+       "ci": [
+        -0.0194,
+        0.08
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0344,
+       "ci": [
+        -0.0089,
+        0.1
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "engineering",
+   "label": "Engineering and testing",
+   "averagePool": 74.1667,
+   "baseRate": 0.4298,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8333,
+       "ci": [
+        0.6833,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7833,
+       "ci": [
+        0.6333,
+        0.9
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.8,
+        0.8,
+        0.9,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6299,
+       "ci": [
+        0.5439,
+        0.7063
+       ],
+       "byYear": [
+        0.6216,
+        0.75,
+        0.6098,
+        0.5526,
+        0.6571,
+        0.5882
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6667,
+       "ci": [
+        0.4167,
+        0.8167
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.6,
+        0.5,
+        0.7,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6833,
+       "ci": [
+        0.5,
+        0.8333
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.7,
+        0.7,
+        0.7,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.8333,
+       "ci": [
+        0.65,
+        0.9167
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.8,
+        0.9,
+        1,
+        0.7
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.0833,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.05,
+       "ci": [
+        -0.1167,
+        0.1667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2034,
+       "ci": [
+        0.0484,
+        0.2843
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        -0.0167,
+        0.3667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.15,
+       "ci": [
+        -0.0333,
+        0.2667
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7267,
+       "ci": [
+        0.5867,
+        0.8333
+       ],
+       "byYear": [
+        0.72,
+        0.84,
+        0.76,
+        0.68,
+        0.76,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6933,
+       "ci": [
+        0.58,
+        0.78
+       ],
+       "byYear": [
+        0.68,
+        0.76,
+        0.68,
+        0.64,
+        0.76,
+        0.64
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6299,
+       "ci": [
+        0.539,
+        0.7063
+       ],
+       "byYear": [
+        0.6216,
+        0.75,
+        0.6098,
+        0.5526,
+        0.6571,
+        0.5882
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.64,
+       "ci": [
+        0.52,
+        0.76
+       ],
+       "byYear": [
+        0.72,
+        0.68,
+        0.6,
+        0.6,
+        0.64,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.62,
+       "ci": [
+        0.4867,
+        0.7333
+       ],
+       "byYear": [
+        0.68,
+        0.68,
+        0.6,
+        0.56,
+        0.6,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.6933,
+       "ci": [
+        0.5667,
+        0.8
+       ],
+       "byYear": [
+        0.64,
+        0.8,
+        0.68,
+        0.64,
+        0.76,
+        0.64
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0333,
+       "ci": [
+        -0.0733,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0,
+       "ci": [
+        -0.06,
+        0.0667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0634,
+       "ci": [
+        -0.0131,
+        0.133
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0533,
+       "ci": [
+        -0.0467,
+        0.1533
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0733,
+       "ci": [
+        -0.0133,
+        0.18
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5533,
+       "ci": [
+        0.44,
+        0.6733
+       ],
+       "byYear": [
+        0.6,
+        0.58,
+        0.58,
+        0.52,
+        0.54,
+        0.5
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5226,
+       "ci": [
+        0.4072,
+        0.6511
+       ],
+       "byYear": [
+        0.54,
+        0.588,
+        0.535,
+        0.476,
+        0.5246,
+        0.472
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5243,
+       "ci": [
+        0.4093,
+        0.6442
+       ],
+       "byYear": [
+        0.5309,
+        0.593,
+        0.5424,
+        0.48,
+        0.5275,
+        0.472
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5267,
+       "ci": [
+        0.41,
+        0.6367
+       ],
+       "byYear": [
+        0.58,
+        0.56,
+        0.5,
+        0.5,
+        0.54,
+        0.48
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5267,
+       "ci": [
+        0.4133,
+        0.6333
+       ],
+       "byYear": [
+        0.6,
+        0.54,
+        0.54,
+        0.46,
+        0.54,
+        0.48
+       ]
+      },
+      "asShown": {
+       "precision": 0.56,
+       "ci": [
+        0.44,
+        0.67
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.58,
+        0.52,
+        0.54,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.02,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0374,
+       "ci": [
+        0.002,
+        0.0581
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0357,
+       "ci": [
+        0.0025,
+        0.0557
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0333,
+       "ci": [
+        -0.0067,
+        0.0767
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0333,
+       "ci": [
+        -0.0033,
+        0.0767
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "building-supply",
+   "label": "Building products supplier",
+   "averagePool": 41.5,
+   "baseRate": 0.498,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7167,
+       "ci": [
+        0.5833,
+        0.85
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.5,
+        0.8,
+        1,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6833,
+       "ci": [
+        0.5667,
+        0.7833
+       ],
+       "byYear": [
+        0.4,
+        0.7,
+        0.7,
+        0.7,
+        0.9,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.645,
+       "ci": [
+        0.5498,
+        0.7262
+       ],
+       "byYear": [
+        0.5,
+        0.7222,
+        0.5652,
+        0.7727,
+        0.75,
+        0.56
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7167,
+       "ci": [
+        0.5333,
+        0.85
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.7,
+        0.7,
+        0.8,
+        0.9
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5667,
+       "ci": [
+        0.4,
+        0.75
+       ],
+       "byYear": [
+        0.4,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8
+       ]
+      },
+      "asShown": {
+       "precision": 0.7167,
+       "ci": [
+        0.5833,
+        0.8333
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.6,
+        0.8,
+        1,
+        0.7
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.15,
+        0.1
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0333,
+       "ci": [
+        -0.0667,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0716,
+       "ci": [
+        -0.0287,
+        0.1551
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0,
+       "ci": [
+        -0.1333,
+        0.2
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.15,
+       "ci": [
+        -0.0667,
+        0.3333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.64,
+       "ci": [
+        0.5067,
+        0.7333
+       ],
+       "byYear": [
+        0.48,
+        0.64,
+        0.6,
+        0.8,
+        0.76,
+        0.56
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6225,
+       "ci": [
+        0.4663,
+        0.7288
+       ],
+       "byYear": [
+        0.4636,
+        0.6,
+        0.56,
+        0.7511,
+        0.8,
+        0.56
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.61,
+       "ci": [
+        0.4666,
+        0.7002
+       ],
+       "byYear": [
+        0.4636,
+        0.6,
+        0.5556,
+        0.7305,
+        0.75,
+        0.56
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6333,
+       "ci": [
+        0.4733,
+        0.74
+       ],
+       "byYear": [
+        0.52,
+        0.56,
+        0.68,
+        0.76,
+        0.72,
+        0.56
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6133,
+       "ci": [
+        0.46,
+        0.7067
+       ],
+       "byYear": [
+        0.52,
+        0.6,
+        0.64,
+        0.72,
+        0.68,
+        0.52
+       ]
+      },
+      "asShown": {
+       "precision": 0.6733,
+       "ci": [
+        0.5067,
+        0.7467
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.68,
+        0.8,
+        0.8,
+        0.56
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0333,
+       "ci": [
+        -0.0267,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0509,
+       "ci": [
+        -0.0062,
+        0.0817
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0634,
+       "ci": [
+        0.009,
+        0.0916
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.04,
+       "ci": [
+        -0.02,
+        0.0867
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.06,
+       "ci": [
+        -0.0067,
+        0.1333
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "trucking",
+   "label": "Trucking",
+   "averagePool": 50.1667,
+   "baseRate": 0.3276,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.75,
+       "ci": [
+        0.55,
+        0.8667
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.7,
+        0.8,
+        0.9,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6833,
+       "ci": [
+        0.5006,
+        0.8333
+       ],
+       "byYear": [
+        0.6,
+        0.9,
+        0.6,
+        0.7,
+        0.8,
+        0.5
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6026,
+       "ci": [
+        0.479,
+        0.7071
+       ],
+       "byYear": [
+        0.6,
+        0.5556,
+        0.6087,
+        0.6154,
+        0.6111,
+        0.625
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4667,
+       "ci": [
+        0.25,
+        0.6833
+       ],
+       "byYear": [
+        0.4,
+        0.6,
+        0.5,
+        0.5,
+        0.4,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4,
+       "ci": [
+        0.1667,
+        0.6167
+       ],
+       "byYear": [
+        0.3,
+        0.4,
+        0.4,
+        0.4,
+        0.5,
+        0.4
+       ]
+      },
+      "asShown": {
+       "precision": 0.7333,
+       "ci": [
+        0.4833,
+        0.85
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.7,
+        0.7,
+        0.9,
+        0.6
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0167,
+       "ci": [
+        -0.1167,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.05,
+       "ci": [
+        -0.1,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1307,
+       "ci": [
+        -0.0037,
+        0.2003
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2667,
+       "ci": [
+        0.05,
+        0.45
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.3333,
+       "ci": [
+        0.1,
+        0.5167
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5267,
+       "ci": [
+        0.3533,
+        0.6667
+       ],
+       "byYear": [
+        0.52,
+        0.52,
+        0.56,
+        0.6,
+        0.48,
+        0.48
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5008,
+       "ci": [
+        0.3362,
+        0.6531
+       ],
+       "byYear": [
+        0.4343,
+        0.4414,
+        0.5738,
+        0.64,
+        0.4691,
+        0.4465
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4997,
+       "ci": [
+        0.3374,
+        0.6331
+       ],
+       "byYear": [
+        0.4225,
+        0.4542,
+        0.5867,
+        0.6154,
+        0.4729,
+        0.4465
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.38,
+       "ci": [
+        0.26,
+        0.5467
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.44,
+        0.36,
+        0.36,
+        0.32
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.3933,
+       "ci": [
+        0.24,
+        0.54
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.44,
+        0.4,
+        0.4,
+        0.32
+       ]
+      },
+      "asShown": {
+       "precision": 0.52,
+       "ci": [
+        0.36,
+        0.6667
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.56,
+        0.56,
+        0.52,
+        0.48
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0067,
+       "ci": [
+        -0.0267,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0192,
+       "ci": [
+        -0.0235,
+        0.0549
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0203,
+       "ci": [
+        -0.0184,
+        0.0546
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.14,
+       "ci": [
+        0.0333,
+        0.22
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1267,
+       "ci": [
+        0.0533,
+        0.2267
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "freight",
+   "label": "Freight brokerage and logistics",
+   "averagePool": 59.5,
+   "baseRate": 0.2884,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7333,
+       "ci": [
+        0.5,
+        0.8667
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.6,
+        0.8,
+        0.9,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6833,
+       "ci": [
+        0.4833,
+        0.7833
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.6,
+        0.7,
+        0.8,
+        0.4
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.562,
+       "ci": [
+        0.4469,
+        0.6645
+       ],
+       "byYear": [
+        0.625,
+        0.4783,
+        0.5833,
+        0.5769,
+        0.5789,
+        0.5294
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4,
+       "ci": [
+        0.2,
+        0.6
+       ],
+       "byYear": [
+        0.5,
+        0.5,
+        0.4,
+        0.4,
+        0.3,
+        0.3
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.3167,
+       "ci": [
+        0.1167,
+        0.5333
+       ],
+       "byYear": [
+        0.4,
+        0.4,
+        0.3,
+        0.2,
+        0.4,
+        0.2
+       ]
+      },
+      "asShown": {
+       "precision": 0.6667,
+       "ci": [
+        0.5167,
+        0.8167
+       ],
+       "byYear": [
+        0.6,
+        0.9,
+        0.5,
+        0.6,
+        0.8,
+        0.6
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0667,
+       "ci": [
+        -0.1167,
+        0.0667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0167,
+       "ci": [
+        -0.0833,
+        0.15
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1047,
+       "ci": [
+        0.0198,
+        0.2195
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2667,
+       "ci": [
+        0.1,
+        0.4667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.35,
+       "ci": [
+        0.1667,
+        0.5667
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.4933,
+       "ci": [
+        0.36,
+        0.6533
+       ],
+       "byYear": [
+        0.52,
+        0.52,
+        0.48,
+        0.52,
+        0.48,
+        0.44
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.4944,
+       "ci": [
+        0.3385,
+        0.64
+       ],
+       "byYear": [
+        0.4674,
+        0.48,
+        0.56,
+        0.6,
+        0.459,
+        0.4
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.488,
+       "ci": [
+        0.3399,
+        0.6093
+       ],
+       "byYear": [
+        0.463,
+        0.4551,
+        0.5708,
+        0.5769,
+        0.4623,
+        0.4
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.36,
+       "ci": [
+        0.2467,
+        0.5133
+       ],
+       "byYear": [
+        0.4,
+        0.44,
+        0.4,
+        0.32,
+        0.32,
+        0.28
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.3533,
+       "ci": [
+        0.2,
+        0.4867
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.36,
+        0.36,
+        0.32,
+        0.28
+       ]
+      },
+      "asShown": {
+       "precision": 0.5,
+       "ci": [
+        0.3533,
+        0.6667
+       ],
+       "byYear": [
+        0.56,
+        0.52,
+        0.48,
+        0.52,
+        0.48,
+        0.44
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.0267,
+        0.0467
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0056,
+       "ci": [
+        -0.0254,
+        0.0629
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.012,
+       "ci": [
+        -0.0121,
+        0.0742
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.14,
+       "ci": [
+        0.0467,
+        0.24
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1467,
+       "ci": [
+        0.0733,
+        0.2867
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.3233,
+       "ci": [
+        0.2433,
+        0.4367
+       ],
+       "byYear": [
+        0.32,
+        0.36,
+        0.42,
+        0.3,
+        0.28,
+        0.26
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.3171,
+       "ci": [
+        0.2426,
+        0.4209
+       ],
+       "byYear": [
+        0.3194,
+        0.3247,
+        0.4189,
+        0.3,
+        0.2771,
+        0.2625
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.317,
+       "ci": [
+        0.2425,
+        0.4195
+       ],
+       "byYear": [
+        0.319,
+        0.3222,
+        0.4205,
+        0.3,
+        0.2777,
+        0.2625
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.31,
+       "ci": [
+        0.24,
+        0.4
+       ],
+       "byYear": [
+        0.3,
+        0.3,
+        0.44,
+        0.3,
+        0.26,
+        0.26
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.2867,
+       "ci": [
+        0.2133,
+        0.37
+       ],
+       "byYear": [
+        0.28,
+        0.3,
+        0.4,
+        0.26,
+        0.26,
+        0.22
+       ]
+      },
+      "asShown": {
+       "precision": 0.3257,
+       "ci": [
+        0.2478,
+        0.44
+       ],
+       "byYear": [
+        0.3229,
+        0.36,
+        0.42,
+        0.3,
+        0.2815,
+        0.27
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0024,
+       "ci": [
+        -0.0046,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0086,
+       "ci": [
+        -0.0007,
+        0.0326
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0088,
+       "ci": [
+        -0.0007,
+        0.0333
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0157,
+       "ci": [
+        -0.0048,
+        0.0644
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0391,
+       "ci": [
+        0.0013,
+        0.1167
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "staffing",
+   "label": "Staffing",
+   "averagePool": 48.1667,
+   "baseRate": 0.428,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7,
+       "ci": [
+        0.5667,
+        0.7833
+       ],
+       "byYear": [
+        0.8,
+        1,
+        0.7,
+        0.7,
+        0.6,
+        0.4
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6167,
+       "ci": [
+        0.4833,
+        0.7167
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.8,
+        0.4,
+        0.5,
+        0.3
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5951,
+       "ci": [
+        0.5037,
+        0.6814
+       ],
+       "byYear": [
+        0.6957,
+        0.8333,
+        0.6765,
+        0.5357,
+        0.4762,
+        0.3529
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.55,
+       "ci": [
+        0.4167,
+        0.7
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.8,
+        0.4,
+        0.5,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6167,
+       "ci": [
+        0.5167,
+        0.6833
+       ],
+       "byYear": [
+        0.6,
+        1,
+        0.8,
+        0.3,
+        0.5,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.5667,
+       "ci": [
+        0.4667,
+        0.6833
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.7,
+        0.5,
+        0.3,
+        0.2
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.1333,
+       "ci": [
+        -0.2333,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.05,
+       "ci": [
+        -0.1333,
+        0.0833
+       ]
+      },
+      "boughtLastYear": {
+       "points": -0.0284,
+       "ci": [
+        -0.1399,
+        0.0946
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0167,
+       "ci": [
+        -0.1833,
+        0.2167
+       ]
+      },
+      "largestByAssets": {
+       "points": -0.05,
+       "ci": [
+        -0.1667,
+        0.1
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6067,
+       "ci": [
+        0.4867,
+        0.7
+       ],
+       "byYear": [
+        0.64,
+        0.84,
+        0.76,
+        0.56,
+        0.44,
+        0.4
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5877,
+       "ci": [
+        0.4529,
+        0.685
+       ],
+       "byYear": [
+        0.6455,
+        0.84,
+        0.76,
+        0.52,
+        0.4288,
+        0.3319
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5706,
+       "ci": [
+        0.4435,
+        0.6585
+       ],
+       "byYear": [
+        0.6504,
+        0.8154,
+        0.6765,
+        0.5357,
+        0.4369,
+        0.3086
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5333,
+       "ci": [
+        0.4133,
+        0.6267
+       ],
+       "byYear": [
+        0.52,
+        0.8,
+        0.68,
+        0.4,
+        0.44,
+        0.36
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5667,
+       "ci": [
+        0.42,
+        0.6533
+       ],
+       "byYear": [
+        0.56,
+        0.8,
+        0.72,
+        0.44,
+        0.48,
+        0.4
+       ]
+      },
+      "asShown": {
+       "precision": 0.6133,
+       "ci": [
+        0.48,
+        0.6867
+       ],
+       "byYear": [
+        0.6,
+        0.84,
+        0.84,
+        0.56,
+        0.44,
+        0.4
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.04,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0256,
+       "ci": [
+        -0.0314,
+        0.0535
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0428,
+       "ci": [
+        -0.0087,
+        0.0729
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.08,
+       "ci": [
+        0,
+        0.1467
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0467,
+       "ci": [
+        -0.02,
+        0.12
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "accounting",
+   "label": "Accounting, payroll and advisory",
+   "averagePool": 164,
+   "baseRate": 0.3966,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7167,
+       "ci": [
+        0.6,
+        0.8333
+       ],
+       "byYear": [
+        0.9,
+        0.7,
+        0.8,
+        0.7,
+        0.5,
+        0.7
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6833,
+       "ci": [
+        0.5167,
+        0.8333
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.8,
+        0.4,
+        0.6,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6026,
+       "ci": [
+        0.5483,
+        0.6501
+       ],
+       "byYear": [
+        0.6329,
+        0.7342,
+        0.6471,
+        0.5455,
+        0.5286,
+        0.5273
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5167,
+       "ci": [
+        0.3167,
+        0.7167
+       ],
+       "byYear": [
+        0.4,
+        0.6,
+        0.6,
+        0.5,
+        0.5,
+        0.5
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.45,
+       "ci": [
+        0.2167,
+        0.6667
+       ],
+       "byYear": [
+        0.4,
+        0.5,
+        0.4,
+        0.5,
+        0.4,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.7833,
+       "ci": [
+        0.65,
+        0.8833
+       ],
+       "byYear": [
+        0.9,
+        0.8,
+        0.9,
+        0.7,
+        0.8,
+        0.6
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0667,
+       "ci": [
+        -0.05,
+        0.1667
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1,
+       "ci": [
+        -0.05,
+        0.2667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1808,
+       "ci": [
+        0.0521,
+        0.2755
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2667,
+       "ci": [
+        0.0833,
+        0.45
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.3333,
+       "ci": [
+        0.1167,
+        0.55
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.74,
+       "ci": [
+        0.64,
+        0.8
+       ],
+       "byYear": [
+        0.84,
+        0.76,
+        0.88,
+        0.72,
+        0.6,
+        0.64
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6267,
+       "ci": [
+        0.5533,
+        0.72
+       ],
+       "byYear": [
+        0.72,
+        0.8,
+        0.68,
+        0.44,
+        0.56,
+        0.56
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6026,
+       "ci": [
+        0.5483,
+        0.6501
+       ],
+       "byYear": [
+        0.6329,
+        0.7342,
+        0.6471,
+        0.5455,
+        0.5286,
+        0.5273
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4867,
+       "ci": [
+        0.36,
+        0.6133
+       ],
+       "byYear": [
+        0.52,
+        0.64,
+        0.48,
+        0.44,
+        0.44,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4733,
+       "ci": [
+        0.32,
+        0.6
+       ],
+       "byYear": [
+        0.52,
+        0.52,
+        0.44,
+        0.48,
+        0.48,
+        0.4
+       ]
+      },
+      "asShown": {
+       "precision": 0.7333,
+       "ci": [
+        0.6333,
+        0.8067
+       ],
+       "byYear": [
+        0.88,
+        0.8,
+        0.88,
+        0.68,
+        0.6,
+        0.56
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0067,
+       "ci": [
+        -0.0467,
+        0.04
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1067,
+       "ci": [
+        0.0133,
+        0.1667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1308,
+       "ci": [
+        0.0487,
+        0.1931
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2467,
+       "ci": [
+        0.12,
+        0.3667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.26,
+       "ci": [
+        0.1333,
+        0.38
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6667,
+       "ci": [
+        0.5933,
+        0.7467
+       ],
+       "byYear": [
+        0.7,
+        0.74,
+        0.8,
+        0.66,
+        0.6,
+        0.5
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6267,
+       "ci": [
+        0.5771,
+        0.6933
+       ],
+       "byYear": [
+        0.7,
+        0.76,
+        0.66,
+        0.58,
+        0.52,
+        0.54
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6026,
+       "ci": [
+        0.5467,
+        0.6492
+       ],
+       "byYear": [
+        0.6329,
+        0.7342,
+        0.6471,
+        0.5455,
+        0.5286,
+        0.5273
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.49,
+       "ci": [
+        0.3967,
+        0.58
+       ],
+       "byYear": [
+        0.56,
+        0.56,
+        0.54,
+        0.46,
+        0.4,
+        0.42
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4733,
+       "ci": [
+        0.38,
+        0.56
+       ],
+       "byYear": [
+        0.56,
+        0.58,
+        0.52,
+        0.44,
+        0.36,
+        0.38
+       ]
+      },
+      "asShown": {
+       "precision": 0.6633,
+       "ci": [
+        0.5933,
+        0.7233
+       ],
+       "byYear": [
+        0.74,
+        0.74,
+        0.8,
+        0.64,
+        0.54,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0033,
+       "ci": [
+        -0.0533,
+        0.03
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0367,
+       "ci": [
+        -0.02,
+        0.0667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0608,
+       "ci": [
+        0.017,
+        0.0978
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1733,
+       "ci": [
+        0.08,
+        0.2567
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.19,
+       "ci": [
+        0.1,
+        0.2733
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "insurance",
+   "label": "Insurance agency",
+   "averagePool": 98.1667,
+   "baseRate": 0.2966,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8667,
+       "ci": [
+        0.7667,
+        0.9667
+       ],
+       "byYear": [
+        1,
+        0.8,
+        0.8,
+        0.7,
+        1,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7667,
+       "ci": [
+        0.6167,
+        0.9
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.9,
+        0.8,
+        0.7,
+        0.8
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6662,
+       "ci": [
+        0.586,
+        0.7415
+       ],
+       "byYear": [
+        0.6667,
+        0.7778,
+        0.6341,
+        0.575,
+        0.6129,
+        0.7308
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6333,
+       "ci": [
+        0.3833,
+        0.8833
+       ],
+       "byYear": [
+        0.7,
+        0.7,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.3667,
+       "ci": [
+        0.1,
+        0.6
+       ],
+       "byYear": [
+        0.4,
+        0.3,
+        0.4,
+        0.4,
+        0.3,
+        0.4
+       ]
+      },
+      "asShown": {
+       "precision": 0.7833,
+       "ci": [
+        0.6833,
+        0.9333
+       ],
+       "byYear": [
+        1,
+        0.8,
+        0.7,
+        0.5,
+        0.9,
+        0.8
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0833,
+       "ci": [
+        -0.15,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0167,
+       "ci": [
+        -0.1167,
+        0.2
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1171,
+       "ci": [
+        0.0191,
+        0.2494
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.15,
+       "ci": [
+        -0.1333,
+        0.4833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.4167,
+       "ci": [
+        0.1833,
+        0.75
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.74,
+       "ci": [
+        0.5733,
+        0.88
+       ],
+       "byYear": [
+        0.8,
+        0.76,
+        0.72,
+        0.68,
+        0.72,
+        0.76
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6933,
+       "ci": [
+        0.5578,
+        0.8
+       ],
+       "byYear": [
+        0.68,
+        0.8,
+        0.6,
+        0.68,
+        0.64,
+        0.76
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6662,
+       "ci": [
+        0.5504,
+        0.7415
+       ],
+       "byYear": [
+        0.6667,
+        0.7778,
+        0.6341,
+        0.575,
+        0.6129,
+        0.7308
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.46,
+       "ci": [
+        0.3067,
+        0.6333
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.48,
+        0.44,
+        0.44,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.32,
+       "ci": [
+        0.2067,
+        0.5067
+       ],
+       "byYear": [
+        0.36,
+        0.44,
+        0.32,
+        0.36,
+        0.24,
+        0.2
+       ]
+      },
+      "asShown": {
+       "precision": 0.74,
+       "ci": [
+        0.58,
+        0.86
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.72,
+        0.64,
+        0.72,
+        0.76
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.0467,
+        0.04
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0467,
+       "ci": [
+        -0.0207,
+        0.1067
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0738,
+       "ci": [
+        -0.0014,
+        0.1497
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.28,
+       "ci": [
+        0.1467,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.42,
+       "ci": [
+        0.22,
+        0.56
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5333,
+       "ci": [
+        0.3867,
+        0.6533
+       ],
+       "byYear": [
+        0.56,
+        0.64,
+        0.58,
+        0.52,
+        0.48,
+        0.42
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.4968,
+       "ci": [
+        0.3624,
+        0.6456
+       ],
+       "byYear": [
+        0.51,
+        0.6103,
+        0.5375,
+        0.472,
+        0.4391,
+        0.412
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4906,
+       "ci": [
+        0.3552,
+        0.6348
+       ],
+       "byYear": [
+        0.51,
+        0.5967,
+        0.5393,
+        0.4731,
+        0.4126,
+        0.412
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.3567,
+       "ci": [
+        0.26,
+        0.4767
+       ],
+       "byYear": [
+        0.38,
+        0.4,
+        0.38,
+        0.4,
+        0.3,
+        0.28
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.3433,
+       "ci": [
+        0.24,
+        0.4533
+       ],
+       "byYear": [
+        0.36,
+        0.4,
+        0.34,
+        0.36,
+        0.32,
+        0.28
+       ]
+      },
+      "asShown": {
+       "precision": 0.5167,
+       "ci": [
+        0.38,
+        0.6567
+       ],
+       "byYear": [
+        0.54,
+        0.62,
+        0.56,
+        0.5,
+        0.46,
+        0.42
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0167,
+       "ci": [
+        -0.0233,
+        0.01
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0199,
+       "ci": [
+        -0.0114,
+        0.0455
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0261,
+       "ci": [
+        -0.0017,
+        0.0496
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.16,
+       "ci": [
+        0.0733,
+        0.25
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1733,
+       "ci": [
+        0.0867,
+        0.2667
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "dental-physician",
+   "label": "Dental, physician or therapy practice",
+   "averagePool": 70.8333,
+   "baseRate": 0.5091,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9167,
+       "ci": [
+        0.8167,
+        0.9833
+       ],
+       "byYear": [
+        0.9,
+        1,
+        0.9,
+        0.9,
+        1,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7833,
+       "ci": [
+        0.6667,
+        0.9
+       ],
+       "byYear": [
+        0.7,
+        1,
+        0.7,
+        0.5,
+        1,
+        0.8
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7098,
+       "ci": [
+        0.6347,
+        0.7759
+       ],
+       "byYear": [
+        0.6905,
+        0.7872,
+        0.6,
+        0.6087,
+        0.7059,
+        0.8667
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.9167,
+       "ci": [
+        0.75,
+        0.9833
+       ],
+       "byYear": [
+        1,
+        1,
+        0.9,
+        0.9,
+        0.9,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.9,
+       "ci": [
+        0.75,
+        0.9833
+       ],
+       "byYear": [
+        1,
+        1,
+        0.8,
+        0.9,
+        0.9,
+        0.8
+       ]
+      },
+      "asShown": {
+       "precision": 0.8167,
+       "ci": [
+        0.6833,
+        0.9167
+       ],
+       "byYear": [
+        0.7,
+        0.8,
+        0.6,
+        1,
+        0.9,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.1,
+       "ci": [
+        -0.2,
+        0
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0333,
+       "ci": [
+        -0.1167,
+        0.15
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1068,
+       "ci": [
+        -0.0076,
+        0.2012
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.1,
+       "ci": [
+        -0.2333,
+        0.0833
+       ]
+      },
+      "largestByAssets": {
+       "points": -0.0833,
+       "ci": [
+        -0.2167,
+        0.0833
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8533,
+       "ci": [
+        0.6933,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.92,
+        0.84,
+        0.88,
+        0.8,
+        0.88
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7933,
+       "ci": [
+        0.6933,
+        0.8733
+       ],
+       "byYear": [
+        0.72,
+        0.92,
+        0.76,
+        0.72,
+        0.76,
+        0.88
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7098,
+       "ci": [
+        0.6235,
+        0.7759
+       ],
+       "byYear": [
+        0.6905,
+        0.7872,
+        0.6,
+        0.6087,
+        0.7059,
+        0.8667
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7467,
+       "ci": [
+        0.6133,
+        0.88
+       ],
+       "byYear": [
+        0.72,
+        0.84,
+        0.84,
+        0.68,
+        0.68,
+        0.72
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.74,
+       "ci": [
+        0.6067,
+        0.8867
+       ],
+       "byYear": [
+        0.76,
+        0.92,
+        0.72,
+        0.64,
+        0.68,
+        0.72
+       ]
+      },
+      "asShown": {
+       "precision": 0.82,
+       "ci": [
+        0.6867,
+        0.8867
+       ],
+       "byYear": [
+        0.88,
+        0.88,
+        0.72,
+        0.76,
+        0.76,
+        0.92
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0333,
+       "ci": [
+        -0.0933,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0267,
+       "ci": [
+        -0.06,
+        0.0733
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1102,
+       "ci": [
+        0.0339,
+        0.1497
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0733,
+       "ci": [
+        -0.0533,
+        0.1533
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.08,
+       "ci": [
+        -0.0467,
+        0.16
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.63,
+       "ci": [
+        0.52,
+        0.7533
+       ],
+       "byYear": [
+        0.68,
+        0.78,
+        0.66,
+        0.56,
+        0.5,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.627,
+       "ci": [
+        0.5092,
+        0.7486
+       ],
+       "byYear": [
+        0.6333,
+        0.76,
+        0.66,
+        0.58,
+        0.5144,
+        0.6141
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6132,
+       "ci": [
+        0.5068,
+        0.7195
+       ],
+       "byYear": [
+        0.6333,
+        0.7684,
+        0.6,
+        0.5673,
+        0.5046,
+        0.6057
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6167,
+       "ci": [
+        0.51,
+        0.7233
+       ],
+       "byYear": [
+        0.64,
+        0.78,
+        0.7,
+        0.52,
+        0.48,
+        0.58
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6,
+       "ci": [
+        0.5,
+        0.71
+       ],
+       "byYear": [
+        0.64,
+        0.78,
+        0.68,
+        0.48,
+        0.46,
+        0.56
+       ]
+      },
+      "asShown": {
+       "precision": 0.6267,
+       "ci": [
+        0.5205,
+        0.75
+       ],
+       "byYear": [
+        0.68,
+        0.78,
+        0.66,
+        0.56,
+        0.48,
+        0.6
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0033,
+       "ci": [
+        -0.02,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0003,
+       "ci": [
+        -0.0209,
+        0.0298
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0134,
+       "ci": [
+        -0.0063,
+        0.0483
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.01,
+       "ci": [
+        -0.0233,
+        0.0633
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0267,
+       "ci": [
+        -0.0067,
+        0.074
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "home-health",
+   "label": "Home health and senior care",
+   "averagePool": 56.6667,
+   "baseRate": 0.5282,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8833,
+       "ci": [
+        0.8,
+        0.95
+       ],
+       "byYear": [
+        0.9,
+        1,
+        0.8,
+        0.8,
+        1,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.85,
+       "ci": [
+        0.7167,
+        0.9167
+       ],
+       "byYear": [
+        0.7,
+        1,
+        0.9,
+        0.8,
+        0.9,
+        0.8
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7146,
+       "ci": [
+        0.638,
+        0.7847
+       ],
+       "byYear": [
+        0.6774,
+        0.7632,
+        0.625,
+        0.6316,
+        0.7333,
+        0.8571
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.9167,
+       "ci": [
+        0.6833,
+        0.9833
+       ],
+       "byYear": [
+        1,
+        1,
+        0.9,
+        0.9,
+        0.9,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.9,
+       "ci": [
+        0.65,
+        0.9667
+       ],
+       "byYear": [
+        1,
+        1,
+        0.8,
+        0.9,
+        0.9,
+        0.8
+       ]
+      },
+      "asShown": {
+       "precision": 0.8,
+       "ci": [
+        0.7,
+        0.9
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.9,
+        0.7,
+        0.8,
+        0.8
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0833,
+       "ci": [
+        -0.1667,
+        -0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.05,
+       "ci": [
+        -0.1167,
+        0.0833
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0854,
+       "ci": [
+        -0.0036,
+        0.1867
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.1167,
+       "ci": [
+        -0.2,
+        0.1167
+       ]
+      },
+      "largestByAssets": {
+       "points": -0.1,
+       "ci": [
+        -0.1833,
+        0.1333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7933,
+       "ci": [
+        0.66,
+        0.9067
+       ],
+       "byYear": [
+        0.76,
+        0.84,
+        0.8,
+        0.76,
+        0.76,
+        0.84
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.8133,
+       "ci": [
+        0.66,
+        0.88
+       ],
+       "byYear": [
+        0.72,
+        0.88,
+        0.88,
+        0.76,
+        0.76,
+        0.88
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7146,
+       "ci": [
+        0.6093,
+        0.7835
+       ],
+       "byYear": [
+        0.6774,
+        0.7632,
+        0.625,
+        0.6316,
+        0.7333,
+        0.8571
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7067,
+       "ci": [
+        0.5533,
+        0.84
+       ],
+       "byYear": [
+        0.64,
+        0.8,
+        0.8,
+        0.64,
+        0.68,
+        0.68
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.7267,
+       "ci": [
+        0.58,
+        0.8533
+       ],
+       "byYear": [
+        0.64,
+        0.88,
+        0.76,
+        0.64,
+        0.68,
+        0.76
+       ]
+      },
+      "asShown": {
+       "precision": 0.7867,
+       "ci": [
+        0.6667,
+        0.88
+       ],
+       "byYear": [
+        0.72,
+        0.88,
+        0.76,
+        0.76,
+        0.76,
+        0.84
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0067,
+       "ci": [
+        -0.06,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0267,
+       "ci": [
+        -0.0687,
+        0.0467
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0721,
+       "ci": [
+        0.0174,
+        0.1307
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.08,
+       "ci": [
+        -0.02,
+        0.1733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.06,
+       "ci": [
+        -0.0267,
+        0.1667
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "medical-equipment",
+   "label": "Medical equipment",
+   "averagePool": 112.5,
+   "baseRate": 0.3871,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.9167,
+       "ci": [
+        0.8167,
+        0.9667
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        1,
+        1,
+        1,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7667,
+       "ci": [
+        0.6167,
+        0.8833
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.9,
+        0.5,
+        0.9,
+        0.6
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6201,
+       "ci": [
+        0.5444,
+        0.6914
+       ],
+       "byYear": [
+        0.6,
+        0.5849,
+        0.6154,
+        0.5818,
+        0.5882,
+        0.75
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.8167,
+       "ci": [
+        0.6,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.8,
+        0.8,
+        0.9,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.8167,
+       "ci": [
+        0.6167,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.8,
+        0.9,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.9333,
+       "ci": [
+        0.7833,
+        1
+       ],
+       "byYear": [
+        0.9,
+        0.8,
+        0.9,
+        1,
+        1,
+        1
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0167,
+       "ci": [
+        -0.0833,
+        0.1
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1667,
+       "ci": [
+        0.0333,
+        0.3
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.3133,
+       "ci": [
+        0.2037,
+        0.3896
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1167,
+       "ci": [
+        0,
+        0.3333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1167,
+       "ci": [
+        -0.0167,
+        0.3167
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8267,
+       "ci": [
+        0.7133,
+        0.9267
+       ],
+       "byYear": [
+        0.72,
+        0.76,
+        0.88,
+        0.84,
+        0.92,
+        0.84
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7,
+       "ci": [
+        0.6067,
+        0.82
+       ],
+       "byYear": [
+        0.68,
+        0.68,
+        0.72,
+        0.64,
+        0.72,
+        0.76
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6201,
+       "ci": [
+        0.5444,
+        0.6914
+       ],
+       "byYear": [
+        0.6,
+        0.5849,
+        0.6154,
+        0.5818,
+        0.5882,
+        0.75
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.74,
+       "ci": [
+        0.6,
+        0.8533
+       ],
+       "byYear": [
+        0.68,
+        0.76,
+        0.8,
+        0.72,
+        0.76,
+        0.72
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.7467,
+       "ci": [
+        0.5933,
+        0.8733
+       ],
+       "byYear": [
+        0.68,
+        0.84,
+        0.88,
+        0.64,
+        0.76,
+        0.68
+       ]
+      },
+      "asShown": {
+       "precision": 0.78,
+       "ci": [
+        0.6533,
+        0.8933
+       ],
+       "byYear": [
+        0.64,
+        0.76,
+        0.84,
+        0.72,
+        0.88,
+        0.84
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0467,
+       "ci": [
+        -0.12,
+        0
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.08,
+       "ci": [
+        -0.0067,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1599,
+       "ci": [
+        0.0876,
+        0.2306
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.04,
+       "ci": [
+        -0.06,
+        0.1733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0333,
+       "ci": [
+        -0.0667,
+        0.14
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.65,
+       "ci": [
+        0.52,
+        0.7833
+       ],
+       "byYear": [
+        0.64,
+        0.66,
+        0.72,
+        0.64,
+        0.58,
+        0.66
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6104,
+       "ci": [
+        0.4816,
+        0.7167
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.64,
+        0.6,
+        0.6,
+        0.6225
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5996,
+       "ci": [
+        0.4806,
+        0.6837
+       ],
+       "byYear": [
+        0.6,
+        0.5849,
+        0.6154,
+        0.5818,
+        0.5882,
+        0.6274
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.65,
+       "ci": [
+        0.53,
+        0.74
+       ],
+       "byYear": [
+        0.6,
+        0.78,
+        0.72,
+        0.62,
+        0.58,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.64,
+       "ci": [
+        0.5233,
+        0.7433
+       ],
+       "byYear": [
+        0.6,
+        0.74,
+        0.76,
+        0.58,
+        0.56,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.64,
+       "ci": [
+        0.52,
+        0.7567
+       ],
+       "byYear": [
+        0.64,
+        0.68,
+        0.72,
+        0.6,
+        0.56,
+        0.64
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.01,
+       "ci": [
+        -0.0433,
+        0.02
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0296,
+       "ci": [
+        0,
+        0.0697
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0404,
+       "ci": [
+        0.0101,
+        0.0921
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.01,
+       "ci": [
+        -0.0467,
+        0.06
+       ]
+      },
+      "largestByAssets": {
+       "points": 0,
+       "ci": [
+        -0.0433,
+        0.0633
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "metal",
+   "label": "Metal stamping and fabrication",
+   "averagePool": 95.8333,
+   "baseRate": 0.4121,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8,
+       "ci": [
+        0.65,
+        0.9167
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.9,
+        0.6,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6167,
+       "ci": [
+        0.4833,
+        0.7333
+       ],
+       "byYear": [
+        0.7,
+        0.7,
+        0.6,
+        0.7,
+        0.5,
+        0.5
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6058,
+       "ci": [
+        0.5355,
+        0.6632
+       ],
+       "byYear": [
+        0.5577,
+        0.7826,
+        0.6111,
+        0.587,
+        0.6098,
+        0.4865
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4667,
+       "ci": [
+        0.35,
+        0.65
+       ],
+       "byYear": [
+        0.5,
+        0.4,
+        0.7,
+        0.6,
+        0.3,
+        0.3
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4833,
+       "ci": [
+        0.35,
+        0.6667
+       ],
+       "byYear": [
+        0.5,
+        0.4,
+        0.7,
+        0.6,
+        0.3,
+        0.4
+       ]
+      },
+      "asShown": {
+       "precision": 0.6667,
+       "ci": [
+        0.5667,
+        0.7667
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.8,
+        0.7,
+        0.4,
+        0.5
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.1333,
+       "ci": [
+        -0.2667,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.05,
+       "ci": [
+        -0.1,
+        0.2
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0609,
+       "ci": [
+        -0.0444,
+        0.158
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2,
+       "ci": [
+        0,
+        0.35
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1833,
+       "ci": [
+        -0.0333,
+        0.3333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7067,
+       "ci": [
+        0.6133,
+        0.7867
+       ],
+       "byYear": [
+        0.76,
+        0.76,
+        0.8,
+        0.68,
+        0.68,
+        0.56
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.64,
+       "ci": [
+        0.5533,
+        0.72
+       ],
+       "byYear": [
+        0.64,
+        0.76,
+        0.68,
+        0.68,
+        0.56,
+        0.52
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6058,
+       "ci": [
+        0.5354,
+        0.6632
+       ],
+       "byYear": [
+        0.5577,
+        0.7826,
+        0.6111,
+        0.587,
+        0.6098,
+        0.4865
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.52,
+       "ci": [
+        0.4,
+        0.6067
+       ],
+       "byYear": [
+        0.52,
+        0.56,
+        0.64,
+        0.6,
+        0.52,
+        0.28
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.48,
+       "ci": [
+        0.3733,
+        0.58
+       ],
+       "byYear": [
+        0.52,
+        0.52,
+        0.56,
+        0.6,
+        0.44,
+        0.24
+       ]
+      },
+      "asShown": {
+       "precision": 0.6667,
+       "ci": [
+        0.5667,
+        0.76
+       ],
+       "byYear": [
+        0.76,
+        0.8,
+        0.72,
+        0.64,
+        0.56,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.04,
+       "ci": [
+        -0.0933,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0267,
+       "ci": [
+        -0.0467,
+        0.1
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0609,
+       "ci": [
+        -0.0023,
+        0.1277
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1467,
+       "ci": [
+        0.0467,
+        0.2867
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1867,
+       "ci": [
+        0.0733,
+        0.32
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.6,
+       "ci": [
+        0.4933,
+        0.6867
+       ],
+       "byYear": [
+        0.58,
+        0.76,
+        0.66,
+        0.66,
+        0.52,
+        0.42
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5678,
+       "ci": [
+        0.4662,
+        0.6633
+       ],
+       "byYear": [
+        0.56,
+        0.7565,
+        0.6,
+        0.5563,
+        0.5184,
+        0.416
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5688,
+       "ci": [
+        0.4643,
+        0.6438
+       ],
+       "byYear": [
+        0.5577,
+        0.7431,
+        0.6111,
+        0.5612,
+        0.5306,
+        0.4091
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5033,
+       "ci": [
+        0.4267,
+        0.5933
+       ],
+       "byYear": [
+        0.52,
+        0.58,
+        0.52,
+        0.52,
+        0.52,
+        0.36
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.52,
+       "ci": [
+        0.4333,
+        0.6067
+       ],
+       "byYear": [
+        0.5,
+        0.6,
+        0.54,
+        0.58,
+        0.54,
+        0.36
+       ]
+      },
+      "asShown": {
+       "precision": 0.6033,
+       "ci": [
+        0.5033,
+        0.67
+       ],
+       "byYear": [
+        0.6,
+        0.76,
+        0.66,
+        0.64,
+        0.54,
+        0.42
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0033,
+       "ci": [
+        -0.0367,
+        0.0267
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0355,
+       "ci": [
+        -0.0135,
+        0.0616
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0345,
+       "ci": [
+        0.0029,
+        0.063
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1,
+       "ci": [
+        0.0233,
+        0.16
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0833,
+       "ci": [
+        0.0167,
+        0.15
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "machinery",
+   "label": "Industrial machinery and components",
+   "averagePool": 192.8333,
+   "baseRate": 0.4503,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8667,
+       "ci": [
+        0.7333,
+        0.95
+       ],
+       "byYear": [
+        0.8,
+        1,
+        1,
+        0.8,
+        0.7,
+        0.9
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7,
+       "ci": [
+        0.5833,
+        0.8333
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.5,
+        0.7,
+        0.5
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6567,
+       "ci": [
+        0.6117,
+        0.6974
+       ],
+       "byYear": [
+        0.5437,
+        0.7976,
+        0.7798,
+        0.5676,
+        0.625,
+        0.6265
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7167,
+       "ci": [
+        0.5,
+        0.85
+       ],
+       "byYear": [
+        0.4,
+        0.6,
+        1,
+        0.9,
+        0.6,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.8,
+       "ci": [
+        0.5833,
+        0.8833
+       ],
+       "byYear": [
+        0.5,
+        0.8,
+        1,
+        0.9,
+        0.7,
+        0.9
+       ]
+      },
+      "asShown": {
+       "precision": 0.8167,
+       "ci": [
+        0.7,
+        0.95
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        1,
+        0.8,
+        0.8,
+        0.7
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.05,
+       "ci": [
+        -0.15,
+        0.0833
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1167,
+       "ci": [
+        -0.05,
+        0.3
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.16,
+       "ci": [
+        0.0569,
+        0.2863
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1,
+       "ci": [
+        -0.0167,
+        0.3333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0167,
+       "ci": [
+        -0.0833,
+        0.2667
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.82,
+       "ci": [
+        0.7333,
+        0.88
+       ],
+       "byYear": [
+        0.72,
+        0.96,
+        1,
+        0.8,
+        0.72,
+        0.72
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7467,
+       "ci": [
+        0.6667,
+        0.8067
+       ],
+       "byYear": [
+        0.72,
+        0.84,
+        0.92,
+        0.6,
+        0.72,
+        0.68
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6567,
+       "ci": [
+        0.6117,
+        0.6974
+       ],
+       "byYear": [
+        0.5437,
+        0.7976,
+        0.7798,
+        0.5676,
+        0.625,
+        0.6265
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6,
+       "ci": [
+        0.5067,
+        0.7133
+       ],
+       "byYear": [
+        0.48,
+        0.6,
+        0.8,
+        0.72,
+        0.56,
+        0.44
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.68,
+       "ci": [
+        0.5533,
+        0.78
+       ],
+       "byYear": [
+        0.52,
+        0.64,
+        0.88,
+        0.76,
+        0.64,
+        0.64
+       ]
+      },
+      "asShown": {
+       "precision": 0.7667,
+       "ci": [
+        0.6933,
+        0.84
+       ],
+       "byYear": [
+        0.72,
+        0.8,
+        1,
+        0.6,
+        0.72,
+        0.76
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0533,
+       "ci": [
+        -0.1067,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.02,
+       "ci": [
+        -0.04,
+        0.1133
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.11,
+       "ci": [
+        0.0479,
+        0.1765
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        0.0467,
+        0.2667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0867,
+       "ci": [
+        -0.0133,
+        0.22
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7633,
+       "ci": [
+        0.7,
+        0.8167
+       ],
+       "byYear": [
+        0.68,
+        0.82,
+        0.96,
+        0.66,
+        0.74,
+        0.72
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7333,
+       "ci": [
+        0.6633,
+        0.7867
+       ],
+       "byYear": [
+        0.7,
+        0.86,
+        0.88,
+        0.66,
+        0.62,
+        0.68
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.6567,
+       "ci": [
+        0.6117,
+        0.6974
+       ],
+       "byYear": [
+        0.5437,
+        0.7976,
+        0.7798,
+        0.5676,
+        0.625,
+        0.6265
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6333,
+       "ci": [
+        0.55,
+        0.7067
+       ],
+       "byYear": [
+        0.52,
+        0.68,
+        0.76,
+        0.76,
+        0.6,
+        0.48
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.61,
+       "ci": [
+        0.5267,
+        0.6933
+       ],
+       "byYear": [
+        0.52,
+        0.66,
+        0.74,
+        0.68,
+        0.58,
+        0.48
+       ]
+      },
+      "asShown": {
+       "precision": 0.7667,
+       "ci": [
+        0.69,
+        0.8067
+       ],
+       "byYear": [
+        0.76,
+        0.8,
+        0.94,
+        0.68,
+        0.7,
+        0.72
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0033,
+       "ci": [
+        -0.0433,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0333,
+       "ci": [
+        -0.02,
+        0.0767
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.11,
+       "ci": [
+        0.0617,
+        0.1399
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1333,
+       "ci": [
+        0.0567,
+        0.2
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1567,
+       "ci": [
+        0.0733,
+        0.2233
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "distribution",
+   "label": "Industrial distribution",
+   "averagePool": 56.6667,
+   "baseRate": 0.5146,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.85,
+       "ci": [
+        0.6833,
+        0.9333
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.9,
+        0.9,
+        0.9,
+        0.7
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.75,
+       "ci": [
+        0.6333,
+        0.8833
+       ],
+       "byYear": [
+        0.6,
+        0.9,
+        0.5,
+        0.9,
+        0.9,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.711,
+       "ci": [
+        0.6363,
+        0.7837
+       ],
+       "byYear": [
+        0.5429,
+        0.8462,
+        0.5556,
+        0.8276,
+        0.8065,
+        0.6875
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.65,
+       "ci": [
+        0.3833,
+        0.85
+       ],
+       "byYear": [
+        0.6,
+        0.7,
+        0.6,
+        0.6,
+        0.8,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6,
+       "ci": [
+        0.3833,
+        0.8333
+       ],
+       "byYear": [
+        0.5,
+        0.8,
+        0.5,
+        0.5,
+        0.7,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.8167,
+       "ci": [
+        0.7167,
+        0.9167
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        0.8,
+        0.9,
+        0.9,
+        0.6
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0333,
+       "ci": [
+        -0.1167,
+        0.0833
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0667,
+       "ci": [
+        -0.0833,
+        0.1667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1056,
+       "ci": [
+        0.015,
+        0.1955
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        -0.0333,
+        0.4333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.2167,
+       "ci": [
+        -0.0167,
+        0.4333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7467,
+       "ci": [
+        0.64,
+        0.8267
+       ],
+       "byYear": [
+        0.6,
+        0.84,
+        0.64,
+        0.88,
+        0.88,
+        0.64
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.72,
+       "ci": [
+        0.6091,
+        0.82
+       ],
+       "byYear": [
+        0.56,
+        0.88,
+        0.6,
+        0.8,
+        0.84,
+        0.64
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.711,
+       "ci": [
+        0.6004,
+        0.7811
+       ],
+       "byYear": [
+        0.5429,
+        0.8462,
+        0.5556,
+        0.8276,
+        0.8065,
+        0.6875
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.68,
+       "ci": [
+        0.5156,
+        0.7733
+       ],
+       "byYear": [
+        0.52,
+        0.72,
+        0.68,
+        0.68,
+        0.88,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6,
+       "ci": [
+        0.4733,
+        0.74
+       ],
+       "byYear": [
+        0.4,
+        0.64,
+        0.6,
+        0.56,
+        0.8,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.7667,
+       "ci": [
+        0.6533,
+        0.84
+       ],
+       "byYear": [
+        0.64,
+        0.8,
+        0.72,
+        0.88,
+        0.88,
+        0.68
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.02,
+       "ci": [
+        -0.0267,
+        0.0533
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0467,
+       "ci": [
+        -0.04,
+        0.0867
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0556,
+       "ci": [
+        0.0006,
+        0.1002
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0867,
+       "ci": [
+        0.0133,
+        0.2067
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1667,
+       "ci": [
+        0.04,
+        0.2533
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5667,
+       "ci": [
+        0.4833,
+        0.7
+       ],
+       "byYear": [
+        0.48,
+        0.64,
+        0.54,
+        0.58,
+        0.62,
+        0.54
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5438,
+       "ci": [
+        0.4697,
+        0.6653
+       ],
+       "byYear": [
+        0.44,
+        0.614,
+        0.5047,
+        0.5739,
+        0.605,
+        0.525
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5437,
+       "ci": [
+        0.4706,
+        0.6636
+       ],
+       "byYear": [
+        0.4421,
+        0.6145,
+        0.5032,
+        0.5733,
+        0.6036,
+        0.5257
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5567,
+       "ci": [
+        0.4767,
+        0.6633
+       ],
+       "byYear": [
+        0.4,
+        0.64,
+        0.54,
+        0.6,
+        0.62,
+        0.54
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5467,
+       "ci": [
+        0.4667,
+        0.6467
+       ],
+       "byYear": [
+        0.42,
+        0.64,
+        0.54,
+        0.58,
+        0.58,
+        0.52
+       ]
+      },
+      "asShown": {
+       "precision": 0.5638,
+       "ci": [
+        0.4844,
+        0.7
+       ],
+       "byYear": [
+        0.48,
+        0.64,
+        0.54,
+        0.58,
+        0.6029,
+        0.54
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0029,
+       "ci": [
+        -0.01,
+        0.01
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.02,
+       "ci": [
+        0.0044,
+        0.0532
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0201,
+       "ci": [
+        0.004,
+        0.0519
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0071,
+       "ci": [
+        -0.0104,
+        0.0733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0171,
+       "ci": [
+        0.0013,
+        0.09
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "printing",
+   "label": "Printing and signage",
+   "averagePool": 38.6667,
+   "baseRate": 0.3707,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5833,
+       "ci": [
+        0.45,
+        0.7833
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.4,
+        0.9,
+        0.6,
+        0.4
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6333,
+       "ci": [
+        0.4513,
+        0.75
+       ],
+       "byYear": [
+        0.8,
+        0.6,
+        0.4,
+        0.9,
+        0.7,
+        0.4
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5621,
+       "ci": [
+        0.4387,
+        0.6735
+       ],
+       "byYear": [
+        0.6,
+        0.5714,
+        0.5333,
+        0.6364,
+        0.6471,
+        0.3846
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6167,
+       "ci": [
+        0.4333,
+        0.7667
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.6,
+        0.8,
+        0.6,
+        0.5
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6333,
+       "ci": [
+        0.45,
+        0.75
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.7,
+        0.8,
+        0.6,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.6333,
+       "ci": [
+        0.4667,
+        0.7833
+       ],
+       "byYear": [
+        0.6,
+        0.7,
+        0.4,
+        0.9,
+        0.7,
+        0.5
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.05,
+       "ci": [
+        -0.05,
+        0.1
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0,
+       "ci": [
+        -0.0833,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0712,
+       "ci": [
+        -0.0106,
+        0.1564
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0167,
+       "ci": [
+        -0.1167,
+        0.1833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0,
+       "ci": [
+        -0.1,
+        0.2
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5067,
+       "ci": [
+        0.34,
+        0.6533
+       ],
+       "byYear": [
+        0.52,
+        0.44,
+        0.6,
+        0.6,
+        0.48,
+        0.4
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.4753,
+       "ci": [
+        0.3336,
+        0.6294
+       ],
+       "byYear": [
+        0.52,
+        0.4643,
+        0.4939,
+        0.5733,
+        0.492,
+        0.308
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4666,
+       "ci": [
+        0.3326,
+        0.6091
+       ],
+       "byYear": [
+        0.4895,
+        0.4483,
+        0.4939,
+        0.5733,
+        0.4691,
+        0.3252
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4933,
+       "ci": [
+        0.3467,
+        0.6067
+       ],
+       "byYear": [
+        0.48,
+        0.52,
+        0.52,
+        0.6,
+        0.44,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4733,
+       "ci": [
+        0.3467,
+        0.6067
+       ],
+       "byYear": [
+        0.44,
+        0.52,
+        0.56,
+        0.56,
+        0.4,
+        0.36
+       ]
+      },
+      "asShown": {
+       "precision": 0.4867,
+       "ci": [
+        0.3395,
+        0.6467
+       ],
+       "byYear": [
+        0.48,
+        0.44,
+        0.56,
+        0.6,
+        0.44,
+        0.4
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.02,
+       "ci": [
+        -0.0267,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0114,
+       "ci": [
+        -0.0177,
+        0.0539
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0201,
+       "ci": [
+        -0.0075,
+        0.0649
+       ]
+      },
+      "largestByRevenue": {
+       "points": -0.0067,
+       "ci": [
+        -0.04,
+        0.08
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0133,
+       "ci": [
+        -0.04,
+        0.0933
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  },
+  {
+   "id": "food",
+   "label": "Food and drink manufacturing",
+   "averagePool": 81.5,
+   "baseRate": 0.308,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7167,
+       "ci": [
+        0.5667,
+        0.8667
+       ],
+       "byYear": [
+        0.6,
+        0.9,
+        0.9,
+        0.6,
+        0.8,
+        0.5
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5833,
+       "ci": [
+        0.3833,
+        0.7167
+       ],
+       "byYear": [
+        0.5,
+        0.6,
+        0.6,
+        0.6,
+        0.5,
+        0.7
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4866,
+       "ci": [
+        0.3989,
+        0.5655
+       ],
+       "byYear": [
+        0.3721,
+        0.6333,
+        0.5526,
+        0.4571,
+        0.4643,
+        0.44
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.55,
+       "ci": [
+        0.3167,
+        0.8
+       ],
+       "byYear": [
+        0.4,
+        0.5,
+        0.5,
+        0.6,
+        0.6,
+        0.7
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5833,
+       "ci": [
+        0.3167,
+        0.7667
+       ],
+       "byYear": [
+        0.4,
+        0.6,
+        0.6,
+        0.6,
+        0.7,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.7167,
+       "ci": [
+        0.5,
+        0.8667
+       ],
+       "byYear": [
+        0.7,
+        0.9,
+        0.8,
+        0.6,
+        0.8,
+        0.5
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.15,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.1333,
+       "ci": [
+        0.0333,
+        0.3
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2301,
+       "ci": [
+        0.0633,
+        0.3466
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        -0.0667,
+        0.3833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1333,
+       "ci": [
+        -0.0167,
+        0.3333
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5467,
+       "ci": [
+        0.4133,
+        0.6933
+       ],
+       "byYear": [
+        0.48,
+        0.6,
+        0.76,
+        0.44,
+        0.52,
+        0.48
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5133,
+       "ci": [
+        0.4016,
+        0.5933
+       ],
+       "byYear": [
+        0.4,
+        0.64,
+        0.6,
+        0.48,
+        0.52,
+        0.44
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.4866,
+       "ci": [
+        0.3806,
+        0.5648
+       ],
+       "byYear": [
+        0.3721,
+        0.6333,
+        0.5526,
+        0.4571,
+        0.4643,
+        0.44
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4467,
+       "ci": [
+        0.3333,
+        0.5733
+       ],
+       "byYear": [
+        0.28,
+        0.44,
+        0.48,
+        0.48,
+        0.6,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4933,
+       "ci": [
+        0.3533,
+        0.6
+       ],
+       "byYear": [
+        0.4,
+        0.48,
+        0.44,
+        0.56,
+        0.6,
+        0.48
+       ]
+      },
+      "asShown": {
+       "precision": 0.5533,
+       "ci": [
+        0.42,
+        0.6733
+       ],
+       "byYear": [
+        0.52,
+        0.56,
+        0.68,
+        0.48,
+        0.56,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0067,
+       "ci": [
+        -0.0533,
+        0.0533
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.04,
+       "ci": [
+        -0.0207,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0668,
+       "ci": [
+        0.0112,
+        0.1425
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1067,
+       "ci": [
+        0,
+        0.22
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.06,
+       "ci": [
+        -0.0133,
+        0.2
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.4167,
+       "ci": [
+        0.3067,
+        0.5167
+       ],
+       "byYear": [
+        0.38,
+        0.48,
+        0.54,
+        0.42,
+        0.36,
+        0.32
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.3839,
+       "ci": [
+        0.2893,
+        0.4822
+       ],
+       "byYear": [
+        0.3407,
+        0.4467,
+        0.4788,
+        0.374,
+        0.3574,
+        0.306
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.3807,
+       "ci": [
+        0.2886,
+        0.473
+       ],
+       "byYear": [
+        0.3527,
+        0.4467,
+        0.4788,
+        0.38,
+        0.3386,
+        0.2873
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4,
+       "ci": [
+        0.3133,
+        0.4967
+       ],
+       "byYear": [
+        0.36,
+        0.38,
+        0.46,
+        0.48,
+        0.38,
+        0.34
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.4167,
+       "ci": [
+        0.32,
+        0.4967
+       ],
+       "byYear": [
+        0.42,
+        0.42,
+        0.48,
+        0.46,
+        0.38,
+        0.34
+       ]
+      },
+      "asShown": {
+       "precision": 0.4033,
+       "ci": [
+        0.3051,
+        0.4967
+       ],
+       "byYear": [
+        0.38,
+        0.44,
+        0.54,
+        0.4,
+        0.36,
+        0.3
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0133,
+       "ci": [
+        -0.0367,
+        0.0133
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0194,
+       "ci": [
+        -0.0161,
+        0.0461
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0227,
+       "ci": [
+        -0.0111,
+        0.0491
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0033,
+       "ci": [
+        -0.0433,
+        0.04
+       ]
+      },
+      "largestByAssets": {
+       "points": -0.0133,
+       "ci": [
+        -0.05,
+        0.03
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "software",
+   "label": "Software",
+   "averagePool": 343.1667,
+   "baseRate": 0.4219,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8333,
+       "ci": [
+        0.7333,
+        0.95
+       ],
+       "byYear": [
+        0.8,
+        0.9,
+        1,
+        0.9,
+        0.6,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.775,
+       "ci": [
+        0.65,
+        0.8667
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.8,
+        0.8,
+        0.9,
+        0.65
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5611,
+       "ci": [
+        0.5232,
+        0.5942
+       ],
+       "byYear": [
+        0.5473,
+        0.6927,
+        0.558,
+        0.4877,
+        0.4967,
+        0.584
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6167,
+       "ci": [
+        0.45,
+        0.8167
+       ],
+       "byYear": [
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.5,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.7,
+       "ci": [
+        0.5,
+        0.85
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.8,
+        0.9,
+        0.6,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.8167,
+       "ci": [
+        0.7,
+        0.9167
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.9,
+        0.7,
+        0.8
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0167,
+       "ci": [
+        -0.1167,
+        0.05
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0417,
+       "ci": [
+        -0.1,
+        0.1833
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.2556,
+       "ci": [
+        0.144,
+        0.3579
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2,
+       "ci": [
+        -0.0167,
+        0.3833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1167,
+       "ci": [
+        -0.05,
+        0.35
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7933,
+       "ci": [
+        0.7,
+        0.8733
+       ],
+       "byYear": [
+        0.84,
+        0.84,
+        0.84,
+        0.8,
+        0.68,
+        0.76
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7333,
+       "ci": [
+        0.66,
+        0.82
+       ],
+       "byYear": [
+        0.64,
+        0.8,
+        0.72,
+        0.76,
+        0.76,
+        0.72
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5611,
+       "ci": [
+        0.5232,
+        0.5942
+       ],
+       "byYear": [
+        0.5473,
+        0.6927,
+        0.558,
+        0.4877,
+        0.4967,
+        0.584
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.7,
+       "ci": [
+        0.58,
+        0.7933
+       ],
+       "byYear": [
+        0.64,
+        0.76,
+        0.68,
+        0.68,
+        0.64,
+        0.8
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6933,
+       "ci": [
+        0.5733,
+        0.7933
+       ],
+       "byYear": [
+        0.68,
+        0.72,
+        0.64,
+        0.68,
+        0.68,
+        0.76
+       ]
+      },
+      "asShown": {
+       "precision": 0.7533,
+       "ci": [
+        0.68,
+        0.8533
+       ],
+       "byYear": [
+        0.76,
+        0.76,
+        0.84,
+        0.8,
+        0.72,
+        0.64
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.04,
+       "ci": [
+        -0.0933,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.02,
+       "ci": [
+        -0.0667,
+        0.1133
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1923,
+       "ci": [
+        0.1297,
+        0.2802
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0533,
+       "ci": [
+        -0.04,
+        0.2067
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.06,
+       "ci": [
+        -0.0467,
+        0.2133
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.76,
+       "ci": [
+        0.6967,
+        0.81
+       ],
+       "byYear": [
+        0.86,
+        0.86,
+        0.72,
+        0.7,
+        0.74,
+        0.68
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7,
+       "ci": [
+        0.63,
+        0.7633
+       ],
+       "byYear": [
+        0.72,
+        0.78,
+        0.72,
+        0.68,
+        0.68,
+        0.62
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5611,
+       "ci": [
+        0.5232,
+        0.5942
+       ],
+       "byYear": [
+        0.5473,
+        0.6927,
+        0.558,
+        0.4877,
+        0.4967,
+        0.584
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6867,
+       "ci": [
+        0.6067,
+        0.76
+       ],
+       "byYear": [
+        0.72,
+        0.8,
+        0.68,
+        0.66,
+        0.52,
+        0.74
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6467,
+       "ci": [
+        0.5633,
+        0.7233
+       ],
+       "byYear": [
+        0.68,
+        0.76,
+        0.64,
+        0.64,
+        0.52,
+        0.64
+       ]
+      },
+      "asShown": {
+       "precision": 0.7033,
+       "ci": [
+        0.6333,
+        0.77
+       ],
+       "byYear": [
+        0.74,
+        0.78,
+        0.72,
+        0.66,
+        0.7,
+        0.62
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0567,
+       "ci": [
+        -0.1067,
+        -0.0067
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0033,
+       "ci": [
+        -0.0533,
+        0.07
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1423,
+       "ci": [
+        0.0883,
+        0.1939
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0167,
+       "ci": [
+        -0.06,
+        0.0967
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0567,
+       "ci": [
+        -0.03,
+        0.1467
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "it-services",
+   "label": "IT services",
+   "averagePool": 337.3333,
+   "baseRate": 0.4157,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.75,
+       "ci": [
+        0.6333,
+        0.8833
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.8,
+        0.9,
+        0.6,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7167,
+       "ci": [
+        0.5833,
+        0.8167
+       ],
+       "byYear": [
+        0.8,
+        0.7,
+        0.6,
+        0.8,
+        0.8,
+        0.6
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5493,
+       "ci": [
+        0.5142,
+        0.5842
+       ],
+       "byYear": [
+        0.5361,
+        0.6763,
+        0.55,
+        0.4899,
+        0.5,
+        0.5433
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5667,
+       "ci": [
+        0.3667,
+        0.75
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.6,
+        0.6,
+        0.4,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6,
+       "ci": [
+        0.4167,
+        0.7667
+       ],
+       "byYear": [
+        0.5,
+        0.6,
+        0.7,
+        0.6,
+        0.5,
+        0.7
+       ]
+      },
+      "asShown": {
+       "precision": 0.7333,
+       "ci": [
+        0.5667,
+        0.8667
+       ],
+       "byYear": [
+        0.8,
+        0.8,
+        0.9,
+        0.8,
+        0.6,
+        0.5
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0167,
+       "ci": [
+        -0.2167,
+        0.1333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0167,
+       "ci": [
+        -0.1667,
+        0.1833
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1841,
+       "ci": [
+        0.0271,
+        0.3125
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1667,
+       "ci": [
+        -0.0667,
+        0.3833
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1333,
+       "ci": [
+        -0.1,
+        0.35
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7467,
+       "ci": [
+        0.66,
+        0.8267
+       ],
+       "byYear": [
+        0.84,
+        0.76,
+        0.8,
+        0.8,
+        0.68,
+        0.6
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7067,
+       "ci": [
+        0.6133,
+        0.78
+       ],
+       "byYear": [
+        0.68,
+        0.72,
+        0.72,
+        0.76,
+        0.8,
+        0.56
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5493,
+       "ci": [
+        0.5142,
+        0.5842
+       ],
+       "byYear": [
+        0.5361,
+        0.6763,
+        0.55,
+        0.4899,
+        0.5,
+        0.5433
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.62,
+       "ci": [
+        0.52,
+        0.7333
+       ],
+       "byYear": [
+        0.6,
+        0.8,
+        0.56,
+        0.56,
+        0.56,
+        0.64
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.62,
+       "ci": [
+        0.4867,
+        0.72
+       ],
+       "byYear": [
+        0.64,
+        0.72,
+        0.56,
+        0.64,
+        0.56,
+        0.6
+       ]
+      },
+      "asShown": {
+       "precision": 0.6333,
+       "ci": [
+        0.5533,
+        0.7267
+       ],
+       "byYear": [
+        0.64,
+        0.72,
+        0.6,
+        0.76,
+        0.56,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.1133,
+       "ci": [
+        -0.1933,
+        -0.02
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0733,
+       "ci": [
+        -0.1667,
+        0.04
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0841,
+       "ci": [
+        0.0089,
+        0.1719
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0133,
+       "ci": [
+        -0.1067,
+        0.1333
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0133,
+       "ci": [
+        -0.0933,
+        0.1733
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.7267,
+       "ci": [
+        0.6467,
+        0.78
+       ],
+       "byYear": [
+        0.82,
+        0.78,
+        0.7,
+        0.7,
+        0.74,
+        0.62
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.6533,
+       "ci": [
+        0.5933,
+        0.7233
+       ],
+       "byYear": [
+        0.66,
+        0.74,
+        0.66,
+        0.66,
+        0.68,
+        0.52
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5493,
+       "ci": [
+        0.5142,
+        0.5842
+       ],
+       "byYear": [
+        0.5361,
+        0.6763,
+        0.55,
+        0.4899,
+        0.5,
+        0.5433
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.62,
+       "ci": [
+        0.54,
+        0.6917
+       ],
+       "byYear": [
+        0.66,
+        0.76,
+        0.62,
+        0.58,
+        0.48,
+        0.62
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6067,
+       "ci": [
+        0.5233,
+        0.68
+       ],
+       "byYear": [
+        0.66,
+        0.7,
+        0.6,
+        0.6,
+        0.56,
+        0.52
+       ]
+      },
+      "asShown": {
+       "precision": 0.6333,
+       "ci": [
+        0.58,
+        0.7033
+       ],
+       "byYear": [
+        0.7,
+        0.7,
+        0.64,
+        0.68,
+        0.56,
+        0.52
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0933,
+       "ci": [
+        -0.13,
+        -0.0233
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.02,
+       "ci": [
+        -0.0833,
+        0.0467
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0841,
+       "ci": [
+        0.038,
+        0.1436
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0133,
+       "ci": [
+        -0.0567,
+        0.1033
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0267,
+       "ci": [
+        -0.0433,
+        0.1167
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "auto",
+   "label": "Car repair, parts and dealerships",
+   "averagePool": 57.8333,
+   "baseRate": 0.4642,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.8667,
+       "ci": [
+        0.7667,
+        0.9667
+       ],
+       "byYear": [
+        0.9,
+        1,
+        0.8,
+        0.9,
+        0.8,
+        0.8
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.8667,
+       "ci": [
+        0.7167,
+        0.9833
+       ],
+       "byYear": [
+        0.7,
+        1,
+        0.8,
+        0.9,
+        0.9,
+        0.9
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7343,
+       "ci": [
+        0.647,
+        0.804
+       ],
+       "byYear": [
+        0.5714,
+        0.9583,
+        0.8108,
+        0.7027,
+        0.6667,
+        0.6957
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.6,
+       "ci": [
+        0.4333,
+        0.8167
+       ],
+       "byYear": [
+        0.4,
+        0.6,
+        0.7,
+        0.8,
+        0.5,
+        0.6
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6333,
+       "ci": [
+        0.4167,
+        0.7833
+       ],
+       "byYear": [
+        0.4,
+        0.7,
+        0.8,
+        0.8,
+        0.6,
+        0.5
+       ]
+      },
+      "asShown": {
+       "precision": 0.8833,
+       "ci": [
+        0.75,
+        0.9667
+       ],
+       "byYear": [
+        0.8,
+        1,
+        0.9,
+        0.9,
+        0.8,
+        0.9
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0167,
+       "ci": [
+        -0.1,
+        0.0833
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0167,
+       "ci": [
+        -0.0833,
+        0.1333
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.1491,
+       "ci": [
+        0.0577,
+        0.2311
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.2833,
+       "ci": [
+        0.0667,
+        0.4667
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.25,
+       "ci": [
+        0.0833,
+        0.5
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.78,
+       "ci": [
+        0.6,
+        0.8733
+       ],
+       "byYear": [
+        0.64,
+        0.96,
+        0.92,
+        0.76,
+        0.72,
+        0.68
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.7806,
+       "ci": [
+        0.5957,
+        0.8533
+       ],
+       "byYear": [
+        0.68,
+        0.96,
+        0.88,
+        0.8,
+        0.72,
+        0.6439
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.7219,
+       "ci": [
+        0.5839,
+        0.7977
+       ],
+       "byYear": [
+        0.5714,
+        0.9326,
+        0.8108,
+        0.7027,
+        0.6667,
+        0.6475
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5933,
+       "ci": [
+        0.4467,
+        0.7267
+       ],
+       "byYear": [
+        0.48,
+        0.64,
+        0.72,
+        0.68,
+        0.52,
+        0.52
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.6067,
+       "ci": [
+        0.46,
+        0.72
+       ],
+       "byYear": [
+        0.48,
+        0.68,
+        0.76,
+        0.72,
+        0.48,
+        0.52
+       ]
+      },
+      "asShown": {
+       "precision": 0.78,
+       "ci": [
+        0.5933,
+        0.88
+       ],
+       "byYear": [
+        0.68,
+        0.96,
+        0.88,
+        0.8,
+        0.68,
+        0.68
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0,
+       "ci": [
+        -0.06,
+        0.0333
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0006,
+       "ci": [
+        -0.0402,
+        0.06
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0581,
+       "ci": [
+        -0.0084,
+        0.1076
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.1867,
+       "ci": [
+        0.0467,
+        0.2867
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.1733,
+       "ci": [
+        0.04,
+        0.2933
+       ]
+      }
+     }
+    },
+    "50": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.5233,
+       "ci": [
+        0.4233,
+        0.6667
+       ],
+       "byYear": [
+        0.46,
+        0.62,
+        0.7,
+        0.56,
+        0.42,
+        0.38
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5142,
+       "ci": [
+        0.4214,
+        0.6596
+       ],
+       "byYear": [
+        0.4539,
+        0.6271,
+        0.665,
+        0.5526,
+        0.416,
+        0.3703
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.5115,
+       "ci": [
+        0.4193,
+        0.6522
+       ],
+       "byYear": [
+        0.448,
+        0.6234,
+        0.665,
+        0.546,
+        0.416,
+        0.3706
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.5167,
+       "ci": [
+        0.4233,
+        0.6333
+       ],
+       "byYear": [
+        0.44,
+        0.62,
+        0.68,
+        0.56,
+        0.42,
+        0.38
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.5167,
+       "ci": [
+        0.4233,
+        0.6333
+       ],
+       "byYear": [
+        0.4,
+        0.64,
+        0.7,
+        0.56,
+        0.42,
+        0.38
+       ]
+      },
+      "asShown": {
+       "precision": 0.5267,
+       "ci": [
+        0.4233,
+        0.67
+       ],
+       "byYear": [
+        0.44,
+        0.66,
+        0.7,
+        0.56,
+        0.42,
+        0.38
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": 0.0033,
+       "ci": [
+        -0.0133,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": 0.0125,
+       "ci": [
+        -0.0044,
+        0.0245
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0152,
+       "ci": [
+        -0.0018,
+        0.0304
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.01,
+       "ci": [
+        -0.0133,
+        0.0733
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.01,
+       "ci": [
+        -0.01,
+        0.06
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "education",
+   "label": "Education",
+   "averagePool": 27.6667,
+   "baseRate": 0.278,
+   "at": {
+    "10": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.55,
+       "ci": [
+        0.3,
+        0.7833
+       ],
+       "byYear": [
+        0.6,
+        0.6,
+        0.7,
+        0.5,
+        0.6,
+        0.3
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.5544,
+       "ci": [
+        0.2774,
+        0.7667
+       ],
+       "byYear": [
+        0.5,
+        0.7,
+        0.6,
+        0.6,
+        0.6053,
+        0.3211
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.511,
+       "ci": [
+        0.2765,
+        0.6827
+       ],
+       "byYear": [
+        0.4118,
+        0.5833,
+        0.6167,
+        0.5,
+        0.6143,
+        0.34
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.4667,
+       "ci": [
+        0.2333,
+        0.8
+       ],
+       "byYear": [
+        0.6,
+        0.4,
+        0.4,
+        0.5,
+        0.5,
+        0.4
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.45,
+       "ci": [
+        0.25,
+        0.75
+       ],
+       "byYear": [
+        0.5,
+        0.4,
+        0.6,
+        0.4,
+        0.5,
+        0.3
+       ]
+      },
+      "asShown": {
+       "precision": 0.5333,
+       "ci": [
+        0.2667,
+        0.75
+       ],
+       "byYear": [
+        0.6,
+        0.7,
+        0.7,
+        0.4,
+        0.5,
+        0.3
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0167,
+       "ci": [
+        -0.1,
+        0.0167
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0211,
+       "ci": [
+        -0.0984,
+        0.0667
+       ]
+      },
+      "boughtLastYear": {
+       "points": 0.0223,
+       "ci": [
+        -0.0641,
+        0.1027
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.0667,
+       "ci": [
+        -0.1,
+        0.15
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0833,
+       "ci": [
+        -0.0667,
+        0.15
+       ]
+      }
+     }
+    },
+    "25": {
+     "methods": {
+      "buyingRecord": {
+       "precision": 0.3,
+       "ci": [
+        0.2067,
+        0.44
+       ],
+       "byYear": [
+        0.36,
+        0.28,
+        0.36,
+        0.24,
+        0.28,
+        0.28
+       ]
+      },
+      "spentMostLastYear": {
+       "precision": 0.2959,
+       "ci": [
+        0.2067,
+        0.4378
+       ],
+       "byYear": [
+        0.3822,
+        0.28,
+        0.345,
+        0.24,
+        0.2737,
+        0.2547
+       ]
+      },
+      "boughtLastYear": {
+       "precision": 0.2955,
+       "ci": [
+        0.2067,
+        0.4382
+       ],
+       "byYear": [
+        0.376,
+        0.28,
+        0.3467,
+        0.24,
+        0.2743,
+        0.256
+       ]
+      },
+      "largestByRevenue": {
+       "precision": 0.2867,
+       "ci": [
+        0.2,
+        0.4467
+       ],
+       "byYear": [
+        0.36,
+        0.24,
+        0.36,
+        0.24,
+        0.24,
+        0.28
+       ]
+      },
+      "largestByAssets": {
+       "precision": 0.2913,
+       "ci": [
+        0.2006,
+        0.44
+       ],
+       "byYear": [
+        0.368,
+        0.28,
+        0.36,
+        0.22,
+        0.26,
+        0.26
+       ]
+      },
+      "asShown": {
+       "precision": 0.2927,
+       "ci": [
+        0.2044,
+        0.44
+       ],
+       "byYear": [
+        0.36,
+        0.28,
+        0.3333,
+        0.24,
+        0.28,
+        0.2629
+       ]
+      }
+     },
+     "gap": {
+      "buyingRecord": {
+       "points": -0.0073,
+       "ci": [
+        -0.0187,
+        0.003
+       ]
+      },
+      "spentMostLastYear": {
+       "points": -0.0032,
+       "ci": [
+        -0.0205,
+        0.0144
+       ]
+      },
+      "boughtLastYear": {
+       "points": -0.0028,
+       "ci": [
+        -0.0171,
+        0.015
+       ]
+      },
+      "largestByRevenue": {
+       "points": 0.006,
+       "ci": [
+        -0.0333,
+        0.0217
+       ]
+      },
+      "largestByAssets": {
+       "points": 0.0014,
+       "ci": [
+        -0.0233,
+        0.0333
+       ]
+      }
+     }
+    },
+    "50": null
+   }
+  }
+ ],
+ "repeatRates": {
+  "tuning": {
+   "1of5|last-year|10M+": {
+    "rate": 0.4388,
+    "n": 1071
+   },
+   "1of5|last-year|under10M": {
+    "rate": 0.2799,
+    "n": 593
+   },
+   "1of5|not-last-year|10M+": {
+    "rate": 0.2002,
+    "n": 2073
+   },
+   "1of5|not-last-year|under10M": {
+    "rate": 0.158,
+    "n": 1424
+   },
+   "2of5|last-year|10M+": {
+    "rate": 0.5386,
+    "n": 841
+   },
+   "2of5|last-year|under10M": {
+    "rate": 0.4376,
+    "n": 617
+   },
+   "2of5|not-last-year|10M+": {
+    "rate": 0.3317,
+    "n": 796
+   },
+   "2of5|not-last-year|under10M": {
+    "rate": 0.242,
+    "n": 839
+   },
+   "3of5|last-year|10M+": {
+    "rate": 0.6322,
+    "n": 696
+   },
+   "3of5|last-year|under10M": {
+    "rate": 0.5451,
+    "n": 710
+   },
+   "3of5|not-last-year|10M+": {
+    "rate": 0.3879,
+    "n": 379
+   },
+   "3of5|not-last-year|under10M": {
+    "rate": 0.3457,
+    "n": 486
+   },
+   "4of5|last-year|10M+": {
+    "rate": 0.7327,
+    "n": 692
+   },
+   "4of5|last-year|under10M": {
+    "rate": 0.6372,
+    "n": 769
+   },
+   "4of5|not-last-year|10M+": {
+    "rate": 0.543,
+    "n": 221
+   },
+   "4of5|not-last-year|under10M": {
+    "rate": 0.4515,
+    "n": 237
+   },
+   "5of5|last-year|10M+": {
+    "rate": 0.8139,
+    "n": 790
+   },
+   "5of5|last-year|50M+": {
+    "rate": 0.8912,
+    "n": 533
+   },
+   "5of5|last-year|under10M": {
+    "rate": 0.7699,
+    "n": 917
+   },
+   "none": {
+    "rate": 0.044,
+    "n": 28382
+   }
+  },
+  "heldOut": {
+   "1of5|last-year|10M+": {
+    "rate": 0.3588,
+    "n": 878
+   },
+   "1of5|last-year|under10M": {
+    "rate": 0.2722,
+    "n": 474
+   },
+   "1of5|not-last-year|10M+": {
+    "rate": 0.1674,
+    "n": 2401
+   },
+   "1of5|not-last-year|under10M": {
+    "rate": 0.1233,
+    "n": 1354
+   },
+   "2of5|last-year|10M+": {
+    "rate": 0.5179,
+    "n": 699
+   },
+   "2of5|last-year|under10M": {
+    "rate": 0.3271,
+    "n": 535
+   },
+   "2of5|not-last-year|10M+": {
+    "rate": 0.249,
+    "n": 996
+   },
+   "2of5|not-last-year|under10M": {
+    "rate": 0.1856,
+    "n": 792
+   },
+   "3of5|last-year|10M+": {
+    "rate": 0.5469,
+    "n": 651
+   },
+   "3of5|last-year|under10M": {
+    "rate": 0.4858,
+    "n": 562
+   },
+   "3of5|not-last-year|10M+": {
+    "rate": 0.3454,
+    "n": 527
+   },
+   "3of5|not-last-year|under10M": {
+    "rate": 0.3148,
+    "n": 467
+   },
+   "4of5|last-year|10M+": {
+    "rate": 0.6924,
+    "n": 647
+   },
+   "4of5|last-year|under10M": {
+    "rate": 0.6072,
+    "n": 611
+   },
+   "4of5|not-last-year|10M+": {
+    "rate": 0.4331,
+    "n": 254
+   },
+   "4of5|not-last-year|under10M": {
+    "rate": 0.3421,
+    "n": 228
+   },
+   "5of5|last-year|10M+": {
+    "rate": 0.8082,
+    "n": 657
+   },
+   "5of5|last-year|50M+": {
+    "rate": 0.8871,
+    "n": 496
+   },
+   "5of5|last-year|under10M": {
+    "rate": 0.7199,
+    "n": 739
+   },
+   "none": {
+    "rate": 0.0378,
+    "n": 27305
+   }
+  }
+ },
+ "repeatByYears": {
+  "tuning": [
+   {
+    "years": 0,
+    "rate": 0.044,
+    "n": 28382
+   },
+   {
+    "years": 1,
+    "rate": 0.2472,
+    "n": 5161
+   },
+   {
+    "years": 2,
+    "rate": 0.3847,
+    "n": 3093
+   },
+   {
+    "years": 3,
+    "rate": 0.5029,
+    "n": 2271
+   },
+   {
+    "years": 4,
+    "rate": 0.6378,
+    "n": 1919
+   },
+   {
+    "years": 5,
+    "rate": 0.8143,
+    "n": 2240
+   }
+  ],
+  "heldOut": [
+   {
+    "years": 0,
+    "rate": 0.0378,
+    "n": 27305
+   },
+   {
+    "years": 1,
+    "rate": 0.1984,
+    "n": 5107
+   },
+   {
+    "years": 2,
+    "rate": 0.3084,
+    "n": 3022
+   },
+   {
+    "years": 3,
+    "rate": 0.4341,
+    "n": 2207
+   },
+   {
+    "years": 4,
+    "rate": 0.5787,
+    "n": 1740
+   },
+   {
+    "years": 5,
+    "rate": 0.7944,
+    "n": 1892
+   }
+  ]
+ },
+ "openForecast": {
+  "year": 2026,
+  "companies": 989,
+  "reportedSoFar": 507,
+  "boughtSoFar": {
+   "buyingRecord": {
+    "10": 10,
+    "25": 23,
+    "50": 46
+   },
+   "spentMostLastYear": {
+    "10": 9,
+    "25": 18,
+    "50": 35
+   }
+  }
+ },
+ "sensitivity": {
+  "anyPositiveAmountCounts": {
+   "10": {
+    "buyingRecord": 0.9833,
+    "spentMostLastYear": 0.7833,
+    "boughtLastYear": 0.598,
+    "largestByRevenue": 0.7167,
+    "largestByAssets": 0.1833
+   },
+   "25": {
+    "buyingRecord": 0.9333,
+    "spentMostLastYear": 0.7533,
+    "boughtLastYear": 0.598,
+    "largestByRevenue": 0.54,
+    "largestByAssets": 0.2667
+   },
+   "50": {
+    "buyingRecord": 0.9067,
+    "spentMostLastYear": 0.73,
+    "boughtLastYear": 0.598,
+    "largestByRevenue": 0.5333,
+    "largestByAssets": 0.29
+   }
+  },
+  "negativeAmountsCountAsPurchases": {
+   "10": {
+    "buyingRecord": 1,
+    "spentMostLastYear": 0.7833,
+    "boughtLastYear": 0.5802,
+    "largestByRevenue": 0.7333,
+    "largestByAssets": 0.2
+   },
+   "25": {
+    "buyingRecord": 0.9533,
+    "spentMostLastYear": 0.7867,
+    "boughtLastYear": 0.5802,
+    "largestByRevenue": 0.5667,
+    "largestByAssets": 0.28
+   },
+   "50": {
+    "buyingRecord": 0.9233,
+    "spentMostLastYear": 0.7633,
+    "boughtLastYear": 0.5802,
+    "largestByRevenue": 0.5533,
+    "largestByAssets": 0.3133
+   }
+  },
+  "valuesAsFirstFiled": {
+   "10": {
+    "buyingRecord": 0.9667,
+    "spentMostLastYear": 0.7833,
+    "boughtLastYear": 0.5686,
+    "largestByRevenue": 0.7167,
+    "largestByAssets": 0.1833
+   },
+   "25": {
+    "buyingRecord": 0.94,
+    "spentMostLastYear": 0.7533,
+    "boughtLastYear": 0.5686,
+    "largestByRevenue": 0.54,
+    "largestByAssets": 0.2667
+   },
+   "50": {
+    "buyingRecord": 0.9067,
+    "spentMostLastYear": 0.7167,
+    "boughtLastYear": 0.5686,
+    "largestByRevenue": 0.53,
+    "largestByAssets": 0.2933
+   }
+  }
+ }
+}

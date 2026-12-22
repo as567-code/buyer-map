@@ -1,0 +1,37 @@
+{
+  "pulled": "2026-12-22",
+  "years": [
+    2009,
+    2025
+  ],
+  "filersInAnyYear": 15888,
+  "panelCompanies": 4999,
+  "siteCompanies": 989,
+  "cleaning": {
+    "companyYearsWithAFigure": 35732,
+    "reportedZero": 10441,
+    "negative": 1369,
+    "under1M": 2247,
+    "usedSecondChoiceTag": 3255,
+    "mainTagZeroButOtherTagPositive": 244,
+    "moreThanTwiceTotalAssets": 52,
+    "yearlySpendingFromQuarterlyReport": 59,
+    "yearlySpendingCorrected": 3,
+    "yearlyRevenueFromQuarterlyReport": 115,
+    "coFilerDuplicatesRemoved": 111,
+    "shellCompaniesRemoved": 13
+  },
+  "restated": {
+    "companyYearsChecked": 26142,
+    "valueChanged": 1251,
+    "boughtFlagChanged": 246,
+    "valueChangedShare": 0.047854028000918064,
+    "boughtFlagChangedShare": 0.009410144594904751
+  },
+  "siteSkipped": {
+    "noLongerFiling": 414,
+    "shell": 5,
+    "outsideMappedIndustries": 987
+  },
+  "filerYears": 118382
+}

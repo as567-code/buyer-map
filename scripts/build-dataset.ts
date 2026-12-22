@@ -47,8 +47,9 @@ const concept = (cik: number): ConceptFact[] => {
 };
 
 // 2. Read the yearly frames.
-// The SEC serves the most recently filed figure for each year. When that comes from a quarterly report it is
-// often one quarter's amount labeled with full-year dates, so yearly figures from quarterly reports are not trusted.
+// The SEC serves the most recently filed figure for each year. When that comes from a quarterly report it can be
+// one quarter's amount labeled with full-year dates, so the annual report's figure is preferred. Sales from a
+// quarterly report are not used at all: the year before is a safer guide to a company's size.
 const cleaning = {
   companyYearsWithAFigure: 0,
   reportedZero: 0,
@@ -80,6 +81,8 @@ YEARS.forEach((y, i) => {
     if (quarterly.has(picked.accn)) {
       cleaning.yearlySpendingFromQuarterlyReport++;
       const annual = picked.tag === 0 ? lastAnnual(concept(cik), picked) : null;
+      // With no annual figure to compare, keep it: some companies (Amazon is one) report real twelve-month
+      // totals in quarterly reports, and dropping those would hide genuine purchases.
       if (annual && annual.val !== picked.val) cleaning.yearlySpendingCorrected++;
       if (annual) Object.assign(picked, { val: annual.val, accn: annual.accn });
     }
