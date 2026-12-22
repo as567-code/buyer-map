@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { fieldMatch, INDUSTRIES, industryById } from '../src/core/industries.ts';
+import { fieldMatch, INDUSTRIES, industryById, PLACED } from '../src/core/industries.ts';
 import { distanceFit, latestRevenue, rankBuyers, sizeFit } from '../src/core/rank.ts';
 import { milesBetween, STATES } from '../src/core/states.ts';
 import { buyer, END, M, rates } from './helpers.ts';
@@ -87,7 +87,15 @@ test('industry map: unique ids, plausible codes, and no code listed as both same
     for (const code of [...i.same, ...i.near]) assert.match(code, /^\d{2,4}$/);
     for (const code of i.near) assert.ok(!i.same.some((s) => code.startsWith(s)), `${i.id}: ${code}`);
   }
-  assert.equal(fieldMatch(industryById('hvac')!, '1731'), 'same');
-  assert.equal(fieldMatch(industryById('hvac')!, '3585'), 'near');
+  assert.deepEqual(fieldMatch(industryById('hvac')!, '1731'), { field: 'same' });
+  assert.deepEqual(fieldMatch(industryById('hvac')!, '3585'), { field: 'near' });
   assert.equal(fieldMatch(industryById('hvac')!, '6021'), null);
+});
+
+test('a hand-placed company matches only the industry it was placed in, and says why', () => {
+  for (const p of PLACED) assert.ok(industryById(p.industry), p.name);
+  const chemed = buyer({ cik: 19584, sic: '8082', sicName: 'Services-Home Health Care Services' });
+  const [s] = rankBuyers([chemed], { ...seller, industry: 'plumbing' }, rates, END);
+  assert.deepEqual([s!.field, s!.placed], ['same', 'owns Roto-Rooter']);
+  assert.equal(rankBuyers([chemed], seller, rates, END).length, 0);
 });

@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { firstFiled, lastAnnual, pickFact, yearToDate, type ConceptFact } from '../scripts/facts.ts';
-import { cleanName, sameName } from '../scripts/names.ts';
+import { bestName, cleanName, sameName } from '../scripts/names.ts';
 
 const fact = (val: number, accn = 'a') => ({ accn, cik: 1, entityName: 'X', start: '2024-01-01', end: '2024-12-31', val });
 const row = (start: string, end: string, val: number, filed: string, accn = filed): ConceptFact => ({ start, end, val, filed, accn, form: '10-Q' });
@@ -51,6 +51,11 @@ test('names lose EDGAR suffixes and shouting, but short initials stay', () => {
   assert.equal(cleanName('AAR CORP'), 'AAR Corp');
   assert.equal(cleanName('PULTEGROUP INC/MI/'), 'Pultegroup Inc');
   assert.equal(cleanName('EMCOR Group, Inc.'), 'EMCOR Group, Inc.');
+  assert.equal(cleanName('CASEY’S GENERAL STORES, INC.'), 'Casey’s General Stores, Inc.');
+  assert.equal(cleanName('Quad/Graphics, Inc.'), 'Quad/Graphics, Inc.');
+  assert.equal(cleanName('Alight, Inc. / Delaware'), 'Alight, Inc.');
+  assert.equal(bestName('BUILDERS FIRSTSOURCE, INC.', 'Builders FirstSource, Inc.'), 'Builders FirstSource, Inc.');
+  assert.equal(bestName('MODEXUS SOLUTIONS, INC.', 'Modine Manufacturing Co'), 'Modexus Solutions, Inc.');
   assert.ok(sameName('ROLLINS INC', 'Rollins, Inc.'));
   assert.ok(!sameName('Modine Manufacturing Co', 'Modexus Solutions, Inc.'));
 });

@@ -126,7 +126,7 @@ function byIndustry(years: number[]) {
     const lists: Lists = {};
     const poolSizes: number[] = [];
     const buyersNext: number[] = [];
-    const inField = companies.filter((c) => fieldMatch(ind, c.sic));
+    const inField = companies.filter((c) => fieldMatch(ind, c.sic, c.cik));
     for (const y of years) {
       const i = at(y);
       const pool = inField.filter((c) => filed(c, i) && boughtBy(c, i));
@@ -138,7 +138,7 @@ function byIndustry(years: number[]) {
       const rest = pool.filter((c) => !shown.some(([s]) => s === c));
       (lists['asShown'] ??= []).push(toRanked(rest.length ? [...shown, rest] : shown, i, usual));
     }
-    const at_ = Object.fromEntries(KS.map((k) => [k, evaluate(lists, k, 'buyingRecord')]));
+    const at_ = Object.fromEntries(KS.map((k) => [k, evaluate(lists, k, 'asShown')]));
     return { id: ind.id, label: ind.label, averagePool: mean(poolSizes), baseRate: mean(buyersNext.map((b, j) => b / poolSizes[j]!)), at: at_ };
   });
 }
@@ -169,6 +169,15 @@ const averageAcrossIndustries = Object.fromEntries(
     return [k, { industries: usable.length, methods: Object.fromEntries(names.map((m) => [m, mean(usable.map((x) => x.at[k]!.methods[m]!.precision))])) }];
   }),
 );
+
+/** How this page's top 10 compares with "spent the most last year", industry by industry. */
+const againstSimplePick = industries.flatMap((x) => (x.at[10] ? [x.at[10].gap['spentMostLastYear']!] : []));
+const industryScoreboard = {
+  industries: againstSimplePick.length,
+  clearlyBetter: againstSimplePick.filter((g) => g.ci[0] > 0).length,
+  tooCloseToCall: againstSimplePick.filter((g) => g.ci[0] <= 0 && g.ci[1] >= 0).length,
+  clearlyWorse: againstSimplePick.filter((g) => g.ci[1] < 0).length,
+};
 
 const anyPositive: Options = { spendOf: (c) => c.spend, hit: (c, i) => (c.spend[i + 1] ?? 0) > 0 };
 const flipped = (s: Company['spend']): (number | null)[] => s.map((v) => (v == null ? null : Math.abs(v)));
@@ -212,6 +221,7 @@ const out = {
   tuning: overall(TUNE, tuneRates),
   ruleChoiceOnTuningYears: ruleChoice(),
   averageAcrossIndustries,
+  industryScoreboard,
   industries,
   repeatRates: { tuning: tuneRates, heldOut: testRates },
   repeatByYears: { tuning: ratesByYearsBought(tuneRates), heldOut: ratesByYearsBought(testRates) },
@@ -238,5 +248,6 @@ for (const x of industries) {
 console.log('\nrepeat rates (tuning -> held out)');
 for (const k of Object.keys(testRates)) console.log(k.padEnd(32), pc(tuneRates[k]?.rate ?? 0), '->', pc(testRates[k]!.rate), `n=${testRates[k]!.n}`);
 console.log('rule choice (tuning years)', JSON.stringify(out.ruleChoiceOnTuningYears));
+console.log('industry scoreboard', JSON.stringify(industryScoreboard));
 console.log('open forecast', JSON.stringify(out.openForecast));
 console.log('sensitivity', JSON.stringify(out.sensitivity));

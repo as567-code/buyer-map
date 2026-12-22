@@ -9,7 +9,7 @@ import { ACQ_TAGS, FIRST_YEAR, LAST_YEAR, REVENUE_TAGS, YEARS, framePath, type F
 import { buyingRecord, isPurchase, MIN_PURCHASE } from '../src/core/record.ts';
 import { fieldMatch, INDUSTRIES } from '../src/core/industries.ts';
 import { isState } from '../src/core/states.ts';
-import { cleanName, sameName } from './names.ts';
+import { bestName, cleanName, sameName } from './names.ts';
 import { pickFact, firstFiled, lastAnnual, yearToDate, type ConceptFact, type PickedFact } from './facts.ts';
 
 const ROOT = join(import.meta.dirname, '..');
@@ -186,7 +186,7 @@ for (const [cik, r] of [...rows].sort((a, b) => a[0] - b[0])) {
   });
   panel.push({
     cik,
-    name: cleanName(r.frameName || subs.get(cik)?.name || String(cik)),
+    name: bestName(r.frameName, subs.get(cik)?.name) || String(cik),
     sic: subs.get(cik)?.sic ?? '',
     state: stateOf(cik),
     spend: r.spend.map((f) => f?.val ?? null),
@@ -213,10 +213,10 @@ for (const [cik, r] of rows) {
   const latest = f.filingDate[0];
   const annualOnly = /^(20-F|40-F)/.test(f.form[0] ?? '');
   if (!latest || daysAgo(latest) > (annualOnly ? 420 : 200)) { skipped.noLongerFiling++; continue; }
-  if (!INDUSTRIES.some((ind) => fieldMatch(ind, s.sic))) { skipped.outsideMappedIndustries++; continue; }
+  if (!INDUSTRIES.some((ind) => fieldMatch(ind, s.sic, cik))) { skipped.outsideMappedIndustries++; continue; }
   const annual = f.form.findIndex((x) => /^(10-K|20-F|40-F)$/.test(x));
   const lastEnd = r.spend.findLast((x) => x)?.end ?? '';
-  const display = cleanName(r.frameName || s.name);
+  const display = bestName(r.frameName, s.name);
   const former = s.formerNames
     .filter((n) => n.to.slice(0, 4) >= String(SITE_FIRST) && !sameName(n.name, display))
     .map((n) => ({ name: cleanName(n.name), until: n.to.slice(0, 7) }));

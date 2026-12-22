@@ -35,7 +35,7 @@ test('every listed company bought recently, is in a mapped field, and appears on
     const r = buyingRecord(c.spend, END);
     assert.ok(r.years > 0, c.name);
     assert.ok(rates[recordKey(r)], recordKey(r));
-    assert.ok(INDUSTRIES.some((i) => fieldMatch(i, c.sic)), c.sic);
+    assert.ok(INDUSTRIES.some((i) => fieldMatch(i, c.sic, c.cik)), c.sic);
   }
 });
 

@@ -23,6 +23,8 @@ export interface Scored<C extends Company = Company> {
   /** Share of companies with this kind of record that bought again the next year, and how many were counted. */
   repeat: { rate: number; n: number };
   field: Field;
+  /** Why the company was placed in this field by hand, when its SEC code didn't fit. */
+  placed?: string;
   fieldFactor: number;
   size: SizeNote;
   sizeFactor: number;
@@ -66,8 +68,9 @@ export function rankBuyers<C extends Company>(companies: readonly C[], seller: S
   if (!(seller.revenue > 0)) throw new RangeError('Revenue must be above zero');
   const out: Scored<C>[] = [];
   for (const company of companies) {
-    const field = fieldMatch(industry, company.sic);
-    if (!field) continue;
+    const match = fieldMatch(industry, company.sic, company.cik);
+    if (!match) continue;
+    const { field, placed } = match;
     const record = buyingRecord(company.spend, end);
     if (record.years === 0) continue;
     const repeat = repeatRate(rates, record);
@@ -75,7 +78,7 @@ export function rankBuyers<C extends Company>(companies: readonly C[], seller: S
     const [size, sizeFactor] = sizeFit(record.typical, latestRevenue(company, end), seller.revenue);
     const { miles, factor: distanceFactor } = distanceFit(seller.state, company.state);
     const score = 100 * repeat.rate * fieldFactor * sizeFactor * distanceFactor;
-    out.push({ company, record, repeat, field, fieldFactor, size, sizeFactor, miles, distanceFactor, score });
+    out.push({ company, record, repeat, field, fieldFactor, size, sizeFactor, miles, distanceFactor, score, ...(placed ? { placed } : {}) });
   }
   return out.sort((a, b) => b.score - a.score || b.record.quietest - a.record.quietest || a.company.cik - b.company.cik);
 }

@@ -52,7 +52,7 @@ export function reason(s: Scored<Buyer>, data: Pick<Dataset, 'firstYear' | 'last
   } else {
     amount = `${money(r.total)} in all, but nothing over $1M in ${data.lastYear}`;
   }
-  const field = `${s.field === 'same' ? 'same field' : 'neighboring field'} (${fieldName(c.sic, c.sicName)})`;
+  const field = `${s.field === 'same' ? 'same field' : 'neighboring field'} (${s.placed ?? fieldName(c.sic, c.sicName)})`;
   return `${how}, ${amount}; ${field}.`;
 }
 
