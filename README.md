@@ -56,7 +56,7 @@ Problems handled along the way, each counted in [`results/cleaning.json`](result
 
 ## What this doesn't do
 
-- It covers public companies only. Private equity, family offices, search funds and private companies, which buy most small businesses, aren't here.
+- It covers public companies only. Private equity, family offices, search funds and private companies, which buy many small businesses, aren't here.
 - It can't see individual deals. Companies report one total per year.
 - It doesn't know what was bought, only the buyer's own industry code.
 - It misses deals paid in shares, and companies that report under a tag of their own.

@@ -11,7 +11,7 @@ export function Limits() {
     <section className="prose" id="limits" aria-labelledby="limits-title">
       <h2 id="limits-title">What this can’t show</h2>
       <ul>
-        <li><strong>Most buyers of small businesses aren’t here.</strong> Private equity firms, family offices, search funds and private companies don’t file these reports. Treat this as the public-company part of a buyer list.</li>
+        <li><strong>Many buyers of small businesses aren’t here.</strong> Private equity firms, family offices, search funds and private companies don’t file these reports. Treat this as the public-company part of a buyer list.</li>
         <li><strong>The size of any single deal.</strong> Companies report one yearly total. $300M could be one deal or sixty.</li>
         <li><strong>What they bought.</strong> Matching is by the buyer’s own SEC industry code, which can be out of date or too broad. A steady buyer in your field may have been buying something else. {PLACED.length} matches were placed by hand where the code was plainly misleading, and each one says so.</li>
         <li><strong>Deals paid for in shares, or under another label.</strong> Only cash reported under four standard tags is counted. Some companies use a tag of their own and look inactive here.</li>
