@@ -66,7 +66,9 @@ export function Evidence() {
   const ladder = backtest.repeatByYears.heldOut;
   const open = backtest.openForecast;
   const board = backtest.industryScoreboard;
-  const avg = backtest.averageAcrossIndustries['10'].methods;
+  const within = backtest.averageAcrossIndustries['10'];
+  const avg = within.methods;
+  const signed = (x: number): string => (100 * x).toFixed(1);
   return (
     <section className="prose" id="tested" aria-labelledby="tested-title">
       <h2 id="tested-title">Does past buying predict future buying?</h2>
@@ -100,10 +102,11 @@ export function Evidence() {
 
       <h3>The gap is smaller inside one industry</h3>
       <p>
-        Each industry has fewer companies to choose from, so every method does well. Averaged over {backtest.averageAcrossIndustries['10'].industries} industries, the buying record gets {percent(avg.buyingRecord)} of
-        its top 10 right and “spent the most last year” gets {percent(avg.spentMostLastYear)}. The list shown on this page gets {percent(avg.asShown)}: it gives up a little accuracy to put
-        companies in the seller’s own field first. Against “spent the most last year” it is clearly better in {board.clearlyBetter} industries, clearly worse in {board.clearlyWorse}, and too close
-        to call in {board.tooCloseToCall}.
+        Each industry has fewer companies to choose from, so every method does well. Averaged over {within.industries} industries, the buying record gets {percent(avg.buyingRecord)} of
+        its top 10 right and “spent the most last year” gets {percent(avg.spentMostLastYear)}. The list shown on this page gets {percent(avg.asShown)}, because it gives up a little accuracy to put
+        companies in the seller’s own field first. That is {signed(within.shownOverSpentMost.points)} points over the simple pick on average
+        ({signed(within.shownOverSpentMost.ci[0]!)} to {signed(within.shownOverSpentMost.ci[1]!)}). Taken one at a time, it is clearly better in {board.clearlyBetter} {board.clearlyBetter === 1 ? 'industry' : 'industries'}, clearly
+        worse in {board.clearlyWorse}, and too close to call in {board.tooCloseToCall}.
       </p>
       <details>
         <summary>Results for every industry</summary>

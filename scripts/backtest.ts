@@ -91,7 +91,8 @@ const draws = Array.from({ length: REPS }, () => {
 
 interface Cell { precision: number; ci: [number, number]; byYear: number[] }
 type Lists = Record<string, Ranked[][]>; // method -> one ranking per year
-function evaluate(lists: Lists, k: number, main: string): { methods: Record<string, Cell>; gap: Record<string, { points: number; ci: [number, number] }> } | null {
+/** `keep` receives every bootstrap value, for averages taken across several evaluations. */
+function evaluate(lists: Lists, k: number, main: string, keep?: (boot: Record<string, number[]>) => void): { methods: Record<string, Cell>; gap: Record<string, { points: number; ci: [number, number] }> } | null {
   const point: Record<string, number[]> = {};
   for (const [m, years] of Object.entries(lists)) {
     const p = years.map((r) => precisionAt(k, r));
@@ -100,6 +101,7 @@ function evaluate(lists: Lists, k: number, main: string): { methods: Record<stri
   }
   const boot: Record<string, number[]> = {};
   for (const [m, years] of Object.entries(lists)) boot[m] = draws.map((w) => mean(years.map((r) => precisionAt(k, r, w) ?? precisionAt(k, r)!)));
+  keep?.(boot);
   const methods = Object.fromEntries(Object.keys(lists).map((m) => [m, { precision: mean(point[m]!), ci: interval(boot[m]!), byYear: point[m]! }]));
   const gap = Object.fromEntries(
     Object.keys(lists).filter((m) => m !== main).map((m) => [m, {
@@ -121,6 +123,7 @@ function overall(years: number[], rates: RepeatRates, o: Options = usual) {
 const tuneRates = measureRates(TUNE);
 const testRates = measureRates(TEST);
 
+const industryBoot: Record<number, Record<string, number[]>[]> = { 10: [], 25: [], 50: [] };
 function byIndustry(years: number[]) {
   return INDUSTRIES.map((ind) => {
     const lists: Lists = {};
@@ -138,7 +141,7 @@ function byIndustry(years: number[]) {
       const rest = pool.filter((c) => !shown.some(([s]) => s === c));
       (lists['asShown'] ??= []).push(toRanked(rest.length ? [...shown, rest] : shown, i, usual));
     }
-    const at_ = Object.fromEntries(KS.map((k) => [k, evaluate(lists, k, 'asShown')]));
+    const at_ = Object.fromEntries(KS.map((k) => [k, evaluate(lists, k, 'asShown', (b) => industryBoot[k]!.push(b))]));
     return { id: ind.id, label: ind.label, averagePool: mean(poolSizes), baseRate: mean(buyersNext.map((b, j) => b / poolSizes[j]!)), at: at_ };
   });
 }
@@ -166,7 +169,12 @@ const averageAcrossIndustries = Object.fromEntries(
   KS.map((k) => {
     const usable = industries.filter((x) => x.at[k]);
     const names = Object.keys(usable[0]!.at[k]!.methods);
-    return [k, { industries: usable.length, methods: Object.fromEntries(names.map((m) => [m, mean(usable.map((x) => x.at[k]!.methods[m]!.precision))])) }];
+    const average = Object.fromEntries(names.map((m) => [m, mean(usable.map((x) => x.at[k]!.methods[m]!.precision))]));
+    const gapTo = (main: string, other: string) => ({
+      points: average[main]! - average[other]!,
+      ci: interval(draws.map((_w, d) => mean(industryBoot[k]!.map((b) => b[main]![d]! - b[other]![d]!)))),
+    });
+    return [k, { industries: usable.length, methods: average, recordOverSpentMost: gapTo('buyingRecord', 'spentMostLastYear'), shownOverSpentMost: gapTo('asShown', 'spentMostLastYear') }];
   }),
 );
 

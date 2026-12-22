@@ -1,5 +1,5 @@
 // A small read-only API over the same ranking code and data the site uses.
-import { createServer, type Server, type ServerResponse } from 'node:http';
+import { createServer, type IncomingMessage, type Server, type ServerResponse } from 'node:http';
 import { toCsv } from '../core/csv.ts';
 import { filingUrl, type Buyer, type Dataset } from '../core/dataset.ts';
 import { homeOf, reason } from '../core/explain.ts';
@@ -42,12 +42,15 @@ function send(res: ServerResponse, status: number, body: unknown): void {
 
 export function createApp(data: Dataset, rates: RepeatRates): Server {
   const end = data.lastYear - data.firstYear;
-  return createServer((req, res) => {
+  const handle = (req: IncomingMessage, res: ServerResponse): void => {
     if (req.method !== 'GET') {
       res.setHeader('allow', 'GET');
       return send(res, 405, { error: 'Only GET is supported' });
     }
-    const url = new URL(req.url ?? '/', 'http://localhost');
+    // "//" and similar targets would make the URL parser throw, or read a host out of the path.
+    const target = req.url ?? '/';
+    if (!target.startsWith('/') || target.startsWith('//') || !URL.canParse(target, 'http://localhost')) return send(res, 400, { error: 'Malformed address' });
+    const url = new URL(target, 'http://localhost');
     if (url.pathname === '/api/health') return send(res, 200, { ok: true, companies: data.companies.length, dataPulled: data.pulled });
     if (url.pathname === '/api/industries') return send(res, 200, INDUSTRIES.map(({ id, label, same, near }) => ({ id, label, sameFieldCodes: same, neighboringCodes: near })));
     if (url.pathname !== '/api/buyers') return send(res, 404, { error: 'Not found. Try /api/industries or /api/buyers' });
@@ -69,5 +72,14 @@ export function createApp(data: Dataset, rates: RepeatRates): Server {
       total: all.length,
       buyers: list.map((s, i) => present(s, i, data)),
     });
+  };
+  return createServer((req, res) => {
+    try {
+      handle(req, res);
+    } catch (err) {
+      console.error(err);
+      if (res.headersSent) res.destroy();
+      else send(res, 500, { error: 'Something went wrong on the server' });
+    }
   });
 }

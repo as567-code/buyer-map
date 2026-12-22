@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { get } from 'node:http';
 import type { AddressInfo } from 'node:net';
 import { after, before, test } from 'node:test';
 import { createApp } from '../src/api/app.ts';
@@ -63,4 +64,13 @@ test('CSV, health, industries, unknown path and wrong method', async () => {
   assert.equal((await fetch(`${base}/nope`)).status, 404);
   const post = await fetch(`${base}/api/buyers?${ok}`, { method: 'POST' });
   assert.deepEqual([post.status, post.headers.get('allow')], [405, 'GET']);
+});
+
+test('a malformed request target gets a 400 and the server keeps running', { timeout: 5000 }, async () => {
+  // fetch() tidies addresses before sending, so this uses the lower-level client.
+  const status = (path: string) => new Promise<number>((resolve, reject) => {
+    get({ host: '127.0.0.1', port: (server.address() as AddressInfo).port, path, agent: false, timeout: 1000 }, (res) => { res.resume(); resolve(res.statusCode!); }).on('error', reject).on('timeout', () => reject(new Error(`no answer for ${path}`)));
+  });
+  for (const path of ['//', '//[', 'http://[', '//example.com/api/health']) assert.equal(await status(path), 400, path);
+  assert.equal((await fetch(`${base}/api/health`)).status, 200);
 });
