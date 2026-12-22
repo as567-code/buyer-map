@@ -1,0 +1,10 @@
+HANDOFF.md
+RESEARCH.md
+node_modules
+.venv
+.claude
+.DS_Store
+._*
+.cache
+*.log
+*.tsbuildinfo
